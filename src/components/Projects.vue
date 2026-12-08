@@ -77,6 +77,20 @@ import { LoaderCircle } from '@lucide/vue'
                 {{ project.description }}
               </p>
 
+              <ul
+                v-if="project.highlights?.length"
+                class="space-y-1.5 text-slate-300 text-sm leading-relaxed"
+              >
+                <li
+                  v-for="item in project.highlights"
+                  :key="item"
+                  class="flex gap-2"
+                >
+                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" aria-hidden="true"></span>
+                  <span>{{ item }}</span>
+                </li>
+              </ul>
+
               <div class="flex flex-wrap gap-2">
                 <span
                   v-for="tech in project.techStack"
@@ -135,6 +149,28 @@ import { LoaderCircle } from '@lucide/vue'
                     />
                   </svg>
                   {{ project.buttonText || 'View Project' }}
+                </a>
+                <a
+                  v-for="extra in project.extraLinks"
+                  :key="extra.url"
+                  :href="extra.url"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-slate-200 bg-slate-900/50 border border-slate-600/50 rounded-lg hover:bg-slate-800/70 transition-colors"
+                >
+                  <svg
+                    width="14"
+                    height="14"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    xmlns="http://www.w3.org/2000/svg"
+                  >
+                    <path
+                      d="M18 13H12V19L19.995 12 L12 5V11H18V13Z"
+                      fill="#cbd5e1"
+                    />
+                  </svg>
+                  {{ extra.label }}
                 </a>
               </div>
             </div>
