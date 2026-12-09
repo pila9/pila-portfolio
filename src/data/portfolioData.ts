@@ -678,11 +678,47 @@ export interface ExperienceItem {
 
 export const experiences: ExperienceItem[] = [
   {
+    id: 'nimo-ai',
+    role: 'AI Solutions Specialist',
+    company: 'NiMo Solutions',
+    location: 'Phnom Penh, Cambodia',
+    period: 'Sep 2026 — Present',
+    description: 'NiMo builds AI and education products for businesses in Cambodia. Projects: NiMo Edu (online learning platform) and an AI Smart Glasses mobile app.',
+    achievements: [
+      {
+        title: 'NiMo Edu – Online Learning Platform',
+        items: [
+          'Develop and improve the NiMo Edu web platform across front end, backend APIs, PostgreSQL database and deployment.',
+          "Built the customer delivery flow for Cambodia Biz Agent, NiMo's AI business-automation kit: a customer account is created automatically on purchase, and buyers find their setup videos and guides in their library.",
+          'Built an admin page to upload, preview and manage setup videos, with an API that shows each video only to customers who bought the product.',
+          "Redesigned UI/UX layouts and user flows, including the AI product's sales page and the Solutions page, using Google Stitch for designs and prototypes.",
+          'Set up an internal test environment, including local stand-ins for Cloudflare Stream and R2, so the team can test uploads without cloud accounts.',
+          'Improved the admin panel (menu grouped by task, Ctrl+K quick search), fixed bugs and added automated tests.',
+        ],
+      },
+      {
+        title: 'AI Smart Glasses Mobile App',
+        items: [
+          'Maintain and improve the front end of an AI Smart Glasses mobile app in Swift and SwiftUI.',
+          'Improve UI/UX, fix bugs and support Khmer and other languages.',
+          'Manage builds, testing and releases through TestFlight, App Store Connect and Google Play Console.',
+        ],
+      },
+      {
+        title: 'Tools & Ways of Working',
+        items: [
+          'Use Claude AI every day for coding, debugging and problem-solving.',
+          'Next.js, React, TypeScript, Tailwind CSS, Node.js, Express, PostgreSQL, Prisma, Swift, SwiftUI, Google Stitch, Git, Railway.',
+        ],
+      },
+    ],
+  },
+  {
     id: 'pm-fedev',
     role: 'Product Owner and Front-end Developer',
     company: 'Everlast Information & Apps Dev Co., Ltd',
     location: 'Phnom Penh, Cambodia',
-    period: 'Jun 2022 — Present',
+    period: 'Jun 2022 — Aug 2026',
     description: 'Products: UMPay (digital wallet and payment gateway), Orkun (home-service marketplace) and OFL (card and payment services).',
     achievements: [
       {
@@ -911,7 +947,7 @@ export const personalInfo = {
   bioLong: [
     "I'm Pila, a woman in tech from Cambodia who connects business goals with digital products. Since 2017 I have worked in tech, first building software and then moving closer to the business side, helping ideas grow into products that customers use.",
     'My journey started in software development, building web and mobile applications from start to finish. Along the way I grew into leading teams: guiding developers, working closely with stakeholders and making sure each release brings real value to the business.',
-    'Today I work across digital payments, e-commerce and online services, turning business needs into clear plans and guiding products from first idea to launch. Because I understand both the business and the code, I can bring business leaders and engineers together.',
+    'Today I work on AI business-automation products, after years in digital payments, e-commerce and online services. I turn business needs into clear plans and guide products from first idea to launch. Because I understand both the business and the code, I can bring business leaders and engineers together.',
     "I believe great technology is built by diverse teams and designed for everyone. I'm proud to be part of the growing community of women shaping Cambodia's digital economy, and I'm ready to bring that perspective to teams around the world.",
   ],
   profileImage: '/personalInfo/profileImage.png',

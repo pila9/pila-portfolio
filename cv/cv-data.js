@@ -41,14 +41,14 @@ window.CV_DATA = {
       title: 'Product Manager',
       tags: ['product', 'ba', 'data'],
       summary:
-        'Product professional with experience since 2017, currently leading digital wallet, payment and marketplace products as a Product Owner. I turn business goals and user needs into roadmaps, clear requirements and on-time releases, and I understand the technical side because I also build the front end. Recent products: UMPay (digital wallet and payment gateway), Orkun (home-service marketplace) and OFL (card and payment services).',
+        'Product professional with experience since 2017, including four years leading digital wallet, payment and marketplace products as a Product Owner, and now working on AI business products. I turn business goals and user needs into roadmaps, clear requirements and on-time releases, and I understand the technical side because I also build the front end. Recent products: UMPay (digital wallet and payment gateway), Orkun (home-service marketplace) and OFL (card and payment services).',
     },
     'product-owner': {
       file: 'Product-Owner',
       title: 'Product Owner',
       tags: ['product', 'ba', 'fe'],
       summary:
-        'Product Owner with experience since 2017 across web, mobile and product roles. I turn business and user needs into clear user stories, acceptance criteria and prioritised backlogs, and work closely with developers because I am one. Product owner for UMPay (digital wallet and payment gateway), Orkun (home-service marketplace) and OFL (card and payment services).',
+        'Product Owner with experience since 2017 across web, mobile and product roles. I turn business and user needs into clear user stories, acceptance criteria and prioritised backlogs, and work closely with developers because I am one. Product owner for UMPay (digital wallet and payment gateway), Orkun (home-service marketplace) and OFL (card and payment services) from 2022 to 2026; now working on AI business products.',
     },
     'business-analyst': {
       file: 'Business-Analyst',
@@ -69,14 +69,14 @@ window.CV_DATA = {
       title: 'Full-Stack Developer',
       tags: ['fe', 'be', 'web', 'ai'],
       summary:
-        'Full-stack developer with experience since 2017. I build responsive front ends with Vue.js, Nuxt.js, React and TypeScript, and back ends with Node.js, Laravel, REST APIs, Prisma and SQL databases. Recent work includes payment, wallet and marketplace systems, plus my own full-stack ERP and online shop deployed on Vercel.',
+        'Full-stack developer with experience since 2017. I build responsive front ends with Vue.js, Nuxt.js, React and TypeScript, and back ends with Node.js, Laravel, REST APIs, Prisma and SQL databases. Currently building the delivery platform for an AI business-automation product with Next.js, Express and PostgreSQL; earlier work includes payment, wallet and marketplace systems, plus my own full-stack ERP and online shop deployed on Vercel.',
     },
     'ai-engineer': {
       file: 'AI-Engineer',
       title: 'AI Engineer',
       tags: ['ai', 'be', 'fe', 'data'],
       summary:
-        'Developer moving into AI engineering, with experience since 2017 building web and product systems. I build AI-assisted workflows and automation, work daily with AI coding tools, and use Python, TypeScript and REST APIs to connect AI services to real business processes such as customer requests and sales.',
+        'AI Solutions Specialist with experience since 2017 building web, mobile and product systems. I currently work on an AI-powered learning platform and an AI smart glasses app, build AI-assisted workflows and automation, work daily with AI coding tools, and use Python, TypeScript and REST APIs to connect AI services to real business processes such as customer requests and sales.',
     },
     frontend: {
       file: 'Frontend-Developer',
@@ -90,7 +90,7 @@ window.CV_DATA = {
       title: 'Assistant Manager',
       tags: ['lead', 'product', 'ba', 'data'],
       summary:
-        'Team-focused professional with experience since 2017 in product and technology. As Product Owner I plan work, set priorities and keep developers, designers, QA and stakeholders aligned through to release. Earlier, at a startup, I acted as Team Leader and Assistant CTO, coordinating the development team and interviewing candidates. Trained in leadership, project management and Agile Scrum.',
+        'Team-focused professional with experience since 2017 in product and technology. As a Product Owner from 2022 to 2026 I planned work, set priorities and kept developers, designers, QA and stakeholders aligned through to release. Earlier, at a startup, I acted as Team Leader and Assistant CTO, coordinating the development team and interviewing candidates. Trained in leadership, project management and Agile Scrum.',
     },
     'web-developer': {
       file: 'Web-Developer',
@@ -109,13 +109,14 @@ window.CV_DATA = {
     { label: 'Product', tags: ['product', 'ba'], items: 'Agile, Scrum, roadmaps, backlog management, sprint planning, Jira' },
     { label: 'Business analysis', tags: ['ba', 'product'], items: 'Requirements gathering, user stories, acceptance criteria, workflows, stakeholder management, UAT' },
     { label: 'Data', tags: ['data'], items: 'Python, Pandas, NumPy, SQL, Plotly, Streamlit, KPI tracking, Google Analytics, Hotjar' },
-    { label: 'AI', tags: ['ai'], items: 'Claude, ChatGPT, Gemini, GitHub Copilot, Codex, AI-assisted workflows and automation' },
-    { label: 'Frontend', tags: ['fe', 'web'], items: 'Vue.js, Nuxt.js, React.js, JavaScript (ES6+), TypeScript' },
-    { label: 'UI frameworks', tags: ['fe', 'web'], items: 'Tailwind CSS, Bootstrap, Vuetify, Element UI, MUI' },
+    { label: 'AI', tags: ['ai'], items: 'Claude, ChatGPT, Gemini, GitHub Copilot, Codex, Google Stitch, AI-assisted workflows and automation' },
+    { label: 'Mobile', tags: ['mobile', 'fe', 'ai'], skipRoles: ['product-owner'], items: 'Swift, SwiftUI, TestFlight, App Store Connect, Google Play Console' },
+    { label: 'Frontend', tags: ['fe', 'web'], items: 'Vue.js, Nuxt.js, React.js, Next.js, JavaScript (ES6+), TypeScript' },
+    { label: 'UI frameworks', tags: ['fe', 'web'], skipRoles: ['ai-engineer', 'product-owner'], items: 'Tailwind CSS, Bootstrap, Vuetify, Element UI, MUI' },
     { label: 'Backend', tags: ['be', 'web', 'ai'], items: 'Node.js, Express, PHP, Laravel, ASP.NET, Python, REST APIs, Prisma' },
     { label: 'Databases', tags: ['be', 'data', 'web'], items: 'MySQL, PostgreSQL, SQL Server, MongoDB' },
-    { label: 'Real-time', tags: ['fe', 'be'], items: 'WebSockets, Pusher, XMPP' },
-    { label: 'Tools', tags: ['fe', 'be', 'web', 'ai'], items: 'Git, GitLab, GitHub, Docker, Nginx, CI/CD, Vercel, Postman, Swagger' },
+    { label: 'Real-time', tags: ['fe', 'be'], skipRoles: ['ai-engineer', 'product-owner'], items: 'WebSockets, Pusher, XMPP' },
+    { label: 'Tools', tags: ['fe', 'be', 'web', 'ai'], items: 'Git, GitLab, GitHub, Docker, Nginx, CI/CD, Vercel, Railway, Postman, Swagger' },
     { label: 'Tools', tags: ['product', 'ba', 'data'], items: 'Jira, GitLab, Postman, Swagger, Google Analytics, Hotjar' },
     { label: 'AI tools', tags: ['product', 'ba', 'fe', 'be', 'web', 'data'], skipRoles: ['ai-engineer'], items: 'ChatGPT, Claude, GitHub Copilot, Gemini' },
     { label: 'Soft skills', tags: ['all'], items: 'Problem-solving, communication, cross-functional teamwork, attention to detail, adaptability, ownership' },
@@ -127,9 +128,43 @@ window.CV_DATA = {
   // ------------------------------------------------------------------
   experience: [
     {
+      role: 'AI Solutions Specialist',
+      company: 'NiMo Solutions',
+      dates: 'Sep 2026 – Present',
+      note: 'NiMo builds AI and education products for businesses in Cambodia. Projects: NiMo Edu (online learning platform) and an AI Smart Glasses mobile app.',
+      groups: [
+        {
+          title: 'NiMo Edu – Online Learning Platform',
+          tags: ['all'],
+          bullets: [
+            { tags: ['fe', 'be', 'web', 'ai'], text: 'Develop and improve the NiMo Edu platform (Next.js, React, TypeScript, Tailwind CSS) across front end, backend APIs (Express), PostgreSQL/Prisma database and deployment on Railway.' },
+            { tags: ['all'], text: "Built the customer delivery flow for Cambodia Biz Agent, NiMo's AI business-automation kit: accounts are created automatically on purchase, and buyers get their setup videos and guides in their library." },
+            { tags: ['ai', 'be', 'fe', 'web'], skipRoles: ['product-owner'], text: 'Built an admin page to upload, preview and manage setup videos, with an API that shows each video only to customers who bought the product.' },
+            { tags: ['fe', 'web', 'product', 'ba'], text: "Redesigned UI/UX layouts and user flows, including the AI product's sales page, using Google Stitch for designs and prototypes." },
+            { tags: ['ai', 'be'], text: 'Set up an internal test environment, with local stand-ins for Cloudflare Stream and R2, so the team can test uploads without cloud accounts.' },
+          ],
+        },
+        {
+          title: 'AI Smart Glasses Mobile App',
+          tags: ['all'],
+          bullets: [
+            { tags: ['all'], text: 'Maintain and improve the front end of an AI Smart Glasses app in Swift and SwiftUI, including UI/UX, bug fixes and Khmer and multilingual support.' },
+            { tags: ['all'], text: 'Manage builds, testing and releases through TestFlight, App Store Connect and Google Play Console.' },
+          ],
+        },
+        {
+          title: '',
+          tags: ['all'], // keeps this line last; the bullet's own tags decide which CVs show it
+          bullets: [
+            { tags: ['ai', 'fe', 'be', 'web'], label: 'AI-assisted development', text: 'Use Claude AI every day for coding, debugging and problem-solving.' },
+          ],
+        },
+      ],
+    },
+    {
       role: 'Product Owner & Front-end Developer',
       company: 'Everlast Information & Apps Dev Co., Ltd',
-      dates: 'Jun 2022 – Present',
+      dates: 'Jun 2022 – Aug 2026',
       note: 'Products: UMPay (digital wallet and payment gateway), Orkun (home-service marketplace) and OFL (card and payment services).',
       groups: [
         {
@@ -152,10 +187,10 @@ window.CV_DATA = {
             { tags: ['fe', 'web', 'be', 'ai'], text: 'Built the admin systems for UMPay, Orkun and OFL, designed around how operations teams really work.' },
             { tags: ['fe', 'web'], text: 'Built customer-facing sites and apps, including the UMPay wallet and checkout pages and the Orkun booking mini app.' },
             { tags: ['fe', 'web'], text: 'Built and maintained responsive web apps with Vue.js, Nuxt.js, React and TypeScript.' },
-            { tags: ['fe'], text: 'Designed screens and layouts myself on projects without a UI/UX designer.' },
-            { tags: ['fe', 'be', 'ai'], text: 'Connected apps to REST APIs and live data with WebSockets and Pusher.' },
+            { tags: ['fe'], skipRoles: ['product-owner'], text: 'Designed screens and layouts myself on projects without a UI/UX designer.' },
+            { tags: ['fe', 'be', 'ai'], skipRoles: ['product-owner'], text: 'Connected apps to REST APIs and live data with WebSockets and Pusher.' },
             { tags: ['fe', 'web', 'data'], text: 'Added payment gateways, analytics (Google Analytics, Hotjar), Firebase and multi-language support.' },
-            { tags: ['fe', 'web'], text: 'Improved speed, stability, SEO and cross-browser support; managed work in Jira and GitLab.' },
+            { tags: ['fe', 'web'], skipRoles: ['product-owner'], text: 'Improved speed, stability, SEO and cross-browser support; managed work in Jira and GitLab.' },
           ],
         },
       ],
@@ -174,7 +209,7 @@ window.CV_DATA = {
             { tags: ['web', 'fe', 'be', 'ai'], text: 'Built responsive web apps with Laravel, PHP, MySQL, JavaScript, jQuery, Bootstrap and Nuxt.js.' },
             { tags: ['ba', 'product'], text: 'Translated business and client requirements into practical layouts and working features.' },
             { tags: ['fe', 'be', 'web', 'data'], text: 'Designed screens, templates and databases myself, with no UI/UX designer on the team.' },
-            { tags: ['fe', 'be', 'web'], text: 'Tested my own work and fixed bugs, with no dedicated QA team.' },
+            { tags: ['fe', 'be', 'web'], skipRoles: ['product-owner'], text: 'Tested my own work and fixed bugs, with no dedicated QA team.' },
             { tags: ['data', 'product', 'fe', 'web'], text: 'Collected user feedback, monitored KPIs and used the data to improve features.' },
             { tags: ['fe', 'web', 'data'], text: 'Added payment gateways, Firebase, analytics (Google Analytics, Hotjar) and multi-language support.' },
           ],
@@ -189,6 +224,7 @@ window.CV_DATA = {
         {
           title: 'Android Developer',
           tags: ['mobile', 'fe', 'web'],
+          skipRoles: ['product-owner'],
           bullets: [
             { tags: ['mobile', 'fe', 'web'], text: 'Developed and maintained the iOneCards Android app in Java and Kotlin, adding features and fixing bugs to improve stability.' },
           ],
@@ -226,7 +262,7 @@ window.CV_DATA = {
           bullets: [
             { tags: ['all'], label: 'Immersive Apps', text: 'Built 2D/3D apps and virtual reality (VR) experiences in Unreal Engine for mobile and Windows, from start to finish.' },
             { tags: ['fe', 'mobile', 'product'], label: '3D UI/UX', text: 'Designed interactive 3D interfaces and animations that are easy to use.' },
-            { tags: ['fe', 'mobile', 'be'], label: 'Performance', text: 'Improved frame rate and app size through asset compression, profiling and testing.' },
+            { tags: ['fe', 'mobile', 'be'], skipRoles: ['product-owner'], label: 'Performance', text: 'Improved frame rate and app size through asset compression, profiling and testing.' },
             { tags: ['product', 'ba', 'data', 'ai'], label: 'Research', text: 'Researched new technologies to show real estate projects better in 3D and VR.' },
             { tags: ['ba', 'product'], label: 'Stakeholder Collaboration', text: 'Turned business needs into practical features and VR experiences.' },
           ],
@@ -238,6 +274,7 @@ window.CV_DATA = {
       company: 'Norton University projects',
       dates: '2015 – 2016',
       tags: ['web', 'fe', 'be', 'mobile'],
+      skipRoles: ['ai-engineer', 'fullstack'], // student projects: dropped where space is tight
       groups: [
         {
           title: '',
