@@ -33,7 +33,7 @@ const { scrollTo } = useSmoothScroll()
         </p>
 
         <!-- Bio -->
-        <p class="text-lg text-slate-400 mb-8 max-w-2xl">
+        <p v-if="personalInfo.bio" class="text-lg text-slate-400 mb-8 max-w-2xl">
           {{ personalInfo.bio }}
         </p>
         <div class="flex flex-col sm:flex-row gap-4 mb-8">

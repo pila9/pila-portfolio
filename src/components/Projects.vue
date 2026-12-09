@@ -12,8 +12,8 @@ import { LoaderCircle } from '@lucide/vue'
         </p>
         <h2 class="text-3xl font-bold text-slate-100 mb-4">Featured Projects</h2>
         <p class="text-slate-400 max-w-2xl mx-auto">
-          A selection of projects I'm proud of, built with modern technologies
-          across digital payment platforms, marketplaces, and e-commerce systems.
+          Products I have built and helped deliver, from digital wallets and payment
+          gateways to service marketplaces, admin systems and my own full-stack projects.
         </p>
       </div>
 
@@ -123,7 +123,7 @@ import { LoaderCircle } from '@lucide/vue'
                       stroke-linejoin="round"
                     />
                   </svg>
-                  It's Privacy
+                  {{ project.privacyLabel || "It's Privacy" }}
                 </span>
               </div>
               <div
