@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>San Pila - CV</title>
+<!--
+  Layout for every role's CV. Content lives in cv-data.js.
+  Preview one role in a browser:  template.html?role=frontend
+-->
+<style>
+  @page { size: A4; margin: 11mm 14mm; }
+  * { box-sizing: border-box; }
+  body { font-family: -apple-system, "Helvetica Neue", Arial, sans-serif; color: #1f2933; font-size: 9.3pt; line-height: 1.34; margin: 0; }
+  h1 { font-size: 22pt; letter-spacing: .5px; margin: 0; color: #0f172a; }
+  .title { font-size: 11pt; color: #0f766e; font-weight: 600; margin: 2px 0 6px; }
+  .contact { font-size: 9pt; color: #475569; }
+  .contact span + span::before { content: "·"; margin: 0 7px; color: #94a3b8; }
+  a { color: inherit; text-decoration: none; }
+  h2 { font-size: 10.5pt; text-transform: uppercase; letter-spacing: 1.2px; color: #0f766e; border-bottom: 1.2px solid #cbd5e1; padding-bottom: 3px; margin: 11px 0 5px; break-after: avoid; }
+  .job { margin-bottom: 7px; }
+  .job-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; break-after: avoid; }
+  .role { font-weight: 700; font-size: 10.3pt; color: #0f172a; }
+  .company { color: #334155; font-weight: 600; }
+  .date { color: #64748b; font-size: 9pt; white-space: nowrap; }
+  .note { color: #475569; font-style: italic; margin: 2px 0 3px; }
+  h3 { font-size: 8.8pt; text-transform: uppercase; letter-spacing: .8px; color: #475569; margin: 4px 0 1px; break-after: avoid; }
+  ul { margin: 2px 0 0; padding-left: 15px; }
+  li { margin: 1px 0; break-inside: avoid; }
+  li b { color: #0f172a; }
+  .skills { display: grid; grid-template-columns: 118px 1fr; gap: 1px 10px; margin: 0; }
+  .skills dt { font-weight: 700; color: #0f172a; }
+  .skills dd { margin: 0; }
+  .item { margin-bottom: 4px; break-inside: avoid; }
+  .item .head { display: flex; justify-content: space-between; gap: 10px; }
+  .muted { color: #64748b; white-space: nowrap; }
+  .item.line { margin-bottom: 2px; }
+  #error { color: #b91c1c; font-weight: 700; }
+</style>
+<script src="cv-data.js"></script>
+</head>
+<body>
+<div id="cv"></div>
+<script>
+(function () {
+  const data = window.CV_DATA;
+  const roleKey = new URLSearchParams(location.search).get('role') || 'product-owner';
+  const role = data.roles[roleKey];
+  const root = document.getElementById('cv');
+  if (!role) {
+    root.innerHTML = '<p id="error">Unknown role "' + roleKey + '". Use one of: ' + Object.keys(data.roles).join(', ') + '</p>';
+    return;
+  }
+
+  const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+  const wanted = new Set(role.tags);
+  // A line is shown when it is not hidden and shares a tag with the role ('all' = every role).
+  const shows = (x) => !x.hidden && !(x.skipRoles || []).includes(roleKey) && (!x.tags || x.tags.includes('all') || x.tags.some((t) => wanted.has(t)));
+  // Lower rank = the role cares about it more (first tag in role.tags wins).
+  const rank = (x) => {
+    if (!x.tags || x.tags.includes('all')) return role.tags.length;
+    const ranks = x.tags.map((t) => role.tags.indexOf(t)).filter((i) => i >= 0);
+    return ranks.length ? Math.min(...ranks) : 99;
+  };
+  const byRank = (list) => list.map((x, i) => ({ x, i })).sort((a, b) => rank(a.x) - rank(b.x) || a.i - b.i).map((o) => o.x);
+
+  document.title = data.profile.name + ' - ' + role.title + ' CV';
+  const p = data.profile;
+  let html = '';
+
+  html += '<header><h1>' + esc(p.name) + '</h1><div class="title">' + esc(role.title) + '</div><div class="contact">'
+    + '<span>' + esc(p.email) + '</span><span>' + esc(p.phone) + '</span><span>' + esc(p.location) + '</span>'
+    + '<span><a href="' + esc(p.websiteUrl) + '">' + esc(p.website) + '</a></span></div></header>';
+
+  html += '<h2>Professional Summary</h2><p style="margin:0">' + esc(role.summary) + '</p>';
+
+  // Skills: one line per label, best-matching first.
+  const seen = new Set();
+  const skills = byRank(data.skills.filter(shows)).filter((s) => (seen.has(s.label) ? false : seen.add(s.label)));
+  html += '<h2>Skills</h2><dl class="skills">' + skills.map((s) => '<dt>' + esc(s.label) + '</dt><dd>' + esc(s.items) + '</dd>').join('') + '</dl>';
+
+  // Experience: jobs keep date order; groups inside a job are ordered by what the role cares about.
+  html += '<h2>Work Experience</h2>';
+  for (const job of data.experience.filter(shows)) {
+    const groups = byRank(job.groups.filter(shows))
+      .map((g) => ({ ...g, bullets: g.bullets.filter(shows) }))
+      .filter((g) => g.bullets.length);
+    if (!groups.length) continue;
+    html += '<div class="job"><div class="job-head"><div><span class="role">' + esc(job.role) + '</span> — <span class="company">'
+      + esc(job.company) + '</span></div><div class="date">' + esc(job.dates) + '</div></div>';
+    if (job.note) html += '<div class="note">' + esc(job.note) + '</div>';
+    for (const g of groups) {
+      if (g.title) html += '<h3>' + esc(g.title) + '</h3>';
+      html += '<ul>' + g.bullets.map((b) => '<li>' + (b.label ? '<b>' + esc(b.label) + ':</b> ' : '') + esc(b.text) + '</li>').join('') + '</ul>';
+    }
+    html += '</div>';
+  }
+
+  const projects = byRank(data.projects.filter(shows));
+  if (projects.length) {
+    html += '<h2>Projects</h2>' + projects.map((pr) => '<div class="item"><div class="head"><b>' + esc(pr.name) + '</b><span class="muted">'
+      + esc(pr.link) + '</span></div>' + esc(pr.text) + '</div>').join('');
+  }
+
+  // One line per entry: title — place, date on the right.
+  const list = (items) => items.map((e) => '<div class="item line"><div class="head"><span><b>' + esc(e.title) + '</b> — '
+    + esc(e.place) + '</span><span class="muted">' + esc(e.dates) + '</span></div></div>').join('');
+  html += '<h2>Education</h2>' + list(data.education);
+  html += '<h2>Certifications</h2>' + list(data.certifications.filter(shows));
+
+  if (data.reference) {
+    const r = data.reference;
+    html += '<h2>Reference</h2><div class="item"><b>' + esc(r.name) + '</b> — ' + esc(r.role) + '<br>' + esc(r.contact) + '</div>';
+  }
+
+  root.innerHTML = html;
+})();
+</script>
+</body>
+</html>

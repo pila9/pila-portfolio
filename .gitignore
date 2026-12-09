@@ -28,3 +28,6 @@ workCV/
 *.njsproj
 *.sln
 *.sw?
+
+# Generated CV PDFs (rebuild with: node cv/build.mjs)
+cv/out/
