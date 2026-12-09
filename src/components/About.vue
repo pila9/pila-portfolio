@@ -1,5 +1,16 @@
 <script setup lang="ts">
-import { personalInfo, productSkills } from '@/data/portfolioData'
+import type { Component } from 'vue'
+import { ChartColumn, CodeXml, Compass, FileText, MessagesSquare, Users } from '@lucide/vue'
+import { personalInfo, productSkills, type ProductSkill } from '@/data/portfolioData'
+
+const skillIcons: Record<ProductSkill['icon'], Component> = {
+  compass: Compass,
+  messages: MessagesSquare,
+  file: FileText,
+  chart: ChartColumn,
+  users: Users,
+  code: CodeXml,
+}
 </script>
 
 <template>
@@ -10,7 +21,7 @@ import { personalInfo, productSkills } from '@/data/portfolioData'
           About me
         </p>
         <h2 class="text-3xl font-bold text-slate-100 mb-4">Introduction</h2>
-        <p class="text-slate-400 max-w-2xl mx-auto">
+        <p v-if="personalInfo.bio" class="text-slate-400 max-w-2xl mx-auto">
           {{ personalInfo.bio }}
         </p>
       </div>
@@ -19,8 +30,13 @@ import { personalInfo, productSkills } from '@/data/portfolioData'
         <!-- Left: Overview & Role Cards -->
         <div class="space-y-8">
           <div class="space-y-4 text-slate-300">
-            <p class="text-base leading-relaxed">
-              {{ personalInfo.bioLong }}
+            <p
+              v-for="(paragraph, i) in personalInfo.bioLong"
+              :key="i"
+              class="text-base leading-relaxed"
+              :class="i === 0 ? 'text-lg text-slate-200' : ''"
+            >
+              {{ paragraph }}
             </p>
           </div>
         </div>
@@ -51,26 +67,23 @@ import { personalInfo, productSkills } from '@/data/portfolioData'
             </p>
           </div>
 
-          <!-- Product Skills with progress bars -->
+          <!-- Core strengths -->
           <div class="space-y-5">
-            <h3 class="text-lg font-semibold text-slate-200">
-              Product Skills
-            </h3>
-            <div class="space-y-4">
+            <h3 class="text-lg font-semibold text-slate-200">Core Strengths</h3>
+            <div class="grid gap-3 sm:grid-cols-2">
               <div
                 v-for="skill in productSkills"
                 :key="skill.id"
-                class="space-y-2"
+                class="group flex gap-3 rounded-xl border border-slate-700/60 bg-slate-800/40 p-4 transition-colors duration-200 hover:border-emerald-400/40 hover:bg-slate-800/70"
               >
-                <div class="flex justify-between items-center">
-                  <span class="text-slate-300 font-medium">{{ skill.name }}</span>
-                  <span class="text-emerald-400 font-medium">{{ skill.level }}%</span>
-                </div>
-                <div class="w-full bg-slate-700/50 rounded-full h-2 overflow-hidden">
-                  <div
-                    class="bg-gradient-to-r from-emerald-500 to-cyan-400 h-2 rounded-full transition-all duration-500"
-                    :style="{ width: `${skill.level}%` }"
-                  />
+                <span
+                  class="grid h-10 w-10 shrink-0 place-items-center rounded-lg bg-emerald-500/10 text-emerald-400 ring-1 ring-emerald-400/20 transition-transform duration-200 group-hover:scale-110"
+                >
+                  <component :is="skillIcons[skill.icon]" class="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div>
+                  <p class="font-semibold text-slate-100">{{ skill.name }}</p>
+                  <p class="mt-1 text-sm leading-snug text-slate-400">{{ skill.description }}</p>
                 </div>
               </div>
             </div>

@@ -16,8 +16,8 @@ const isAchievementGroup = (achievement: string | { title: string; items: string
         </p>
         <h2 class="text-3xl font-bold text-slate-100 mb-4">Work Experience</h2>
         <p class="text-slate-400 max-w-2xl mx-auto">
-          A look at the roles, teams, and systems I've contributed to as a
-          product owner and front-end developer.
+          The companies, teams and products I have worked with, from web and app
+          development to product ownership.
         </p>
       </div>
 
