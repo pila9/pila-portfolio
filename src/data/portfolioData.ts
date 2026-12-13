@@ -903,16 +903,18 @@ export const certificates: Certificate[] = [
 ]
 
 export const personalInfo = {
-  name: 'San Pila',
-  title: 'Product & Business Analysis | Software Development | Team Leadership',
-  tagline: 'I turn business goals and user needs into digital products that work.',
+  name: 'Pila San',
+  title: 'Technology Professional | Product Owner | Business Analysis | Software Development',
+  tagline: 'Bridging business needs and technology to build meaningful digital products and solutions.',
   bio: '',
   // About section: one string per paragraph.
   bioLong: [
-    "I'm Pila, a woman in tech from Cambodia who connects business goals with digital products. Since 2017 I have worked in tech, first building software and then moving closer to the business side, helping ideas grow into products that customers use.",
-    'My journey started in software development, building web and mobile applications from start to finish. Along the way I grew into leading teams: guiding developers, working closely with stakeholders and making sure each release brings real value to the business.',
-    'Today I work across digital payments, e-commerce and online services, turning business needs into clear plans and guiding products from first idea to launch. Because I understand both the business and the code, I can bring business leaders and engineers together.',
-    "I believe great technology is built by diverse teams and designed for everyone. I'm proud to be part of the growing community of women shaping Cambodia's digital economy, and I'm ready to bring that perspective to teams around the world.",
+    "I'm Pila, a technology professional from Cambodia with 8+ years of experience in <strong>software development, digital product development, and business-focused technology solutions</strong>.",
+    'Since starting my career as a Software Developer in 2017, I have gained hands-on experience in frontend and backend development, database management, API integration, UI/UX design, software testing, and deployment.',
+    'Over the years, I have expanded into Product Ownership and Business Analysis, working with business stakeholders, management, designers, and development teams to analyze requirements, define product features, manage backlogs, and deliver technology solutions aligned with business needs.',
+    'I bring a combination of <strong>software development expertise, product thinking, and business understanding</strong>, allowing me to connect business needs with practical technology solutions.',
+    'My career goal is to continue growing in <strong>Software Development, Business Analysis, Product Management, and Digital Transformation</strong>, contributing to product development, business strategy, process improvement, and technology-driven innovation.',
+    "As a woman in technology in Cambodia, I'm passionate about continuous learning, collaboration, and building digital solutions that create meaningful impact.",
   ],
   profileImage: '/personalInfo/profileImage.png',
 }
