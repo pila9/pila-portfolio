@@ -84,6 +84,7 @@ export interface Project {
   privacyLabel?: string
   buttonText?: string
   status?: string
+  comingSoonLabel?: string
   links: {
     live?: string
     github?: string
@@ -480,6 +481,7 @@ export const projects: Project[] = [
     techStack: ['React', 'JavaScript', 'TypeScript', 'Node.js', 'Express REST API', 'Prisma', 'PostgreSQL', 'Vercel'],
     privacy: false,
     status: 'Still Improving',
+    comingSoonLabel: 'App Coming Soon',
     buttonText: 'Open ERP Demo',
     extraLinks: [{ label: 'Visit Online Shop', url: 'https://inventra-erp-starter.vercel.app/shop#home' }],
     links: {

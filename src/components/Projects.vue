@@ -172,6 +172,13 @@ import { LoaderCircle } from '@lucide/vue'
                   </svg>
                   {{ extra.label }}
                 </a>
+                <span
+                  v-if="project.comingSoonLabel"
+                  class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-slate-300 bg-slate-900/50 border border-slate-600/50 rounded-lg"
+                  aria-label="App coming soon"
+                >
+                  {{ project.comingSoonLabel }}
+                </span>
               </div>
             </div>
           </div>
