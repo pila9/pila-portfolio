@@ -121,7 +121,7 @@ window.CV_DATA = {
     { label: 'Tools', tags: ['product', 'ba', 'data'], items: 'Jira, GitLab, Postman, Swagger, Google Analytics, Hotjar' },
     { label: 'AI tools', tags: ['product', 'ba', 'fe', 'be', 'web', 'data'], skipRoles: ['ai-engineer'], items: 'ChatGPT, Claude, GitHub Copilot, Gemini' },
     { label: 'Soft skills', tags: ['all'], items: 'Problem-solving, communication, cross-functional teamwork, attention to detail, adaptability, ownership' },
-    { label: 'Languages', tags: ['all'], items: 'Khmer, English' },
+    { label: 'Languages', tags: ['all'], items: 'Khmer (native), English (good)' },
   ],
 
   // ------------------------------------------------------------------
