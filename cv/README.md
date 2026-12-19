@@ -30,6 +30,10 @@ Role names: `product-manager`, `product-owner`, `business-analyst`, `data-analys
 file, `hr-standard.html`. Edit its text directly, then run `node cv/build.mjs hr`. It is saved as
 `out/San-Pila-CV.pdf`.
 
+**Editable Word files:** `node cv/build-docx.mjs` makes `out/San-Pila-CV.docx` (HR) and
+`out/San-Pila-CV-Product-Owner.docx`. Add names to choose others, e.g. `node cv/build-docx.mjs hr frontend`.
+Open them in Google Docs, Microsoft Word or LibreOffice (TextEdit shows the layout wrongly).
+
 To preview a role in a browser, open `template.html?role=frontend` (any role name).
 
 ## Common changes
