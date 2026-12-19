@@ -3,6 +3,7 @@
 //   node cv/build.mjs                  -> all roles
 //   node cv/build.mjs frontend         -> one role
 //   node cv/build.mjs frontend data-analyst
+//   node cv/build.mjs hr               -> the HR-standard CV (cv/hr-standard.html)
 //
 // PDFs are written to cv/out/. Needs Google Chrome installed.
 
@@ -36,24 +37,36 @@ if (!chrome) {
 }
 
 const asked = process.argv.slice(2);
-const unknown = asked.filter((r) => !roles[r]);
+const wantHr = asked.length === 0 || asked.includes('hr');
+const roleArgs = asked.filter((r) => r !== 'hr');
+const unknown = roleArgs.filter((r) => !roles[r]);
 if (unknown.length) {
-  console.error('Unknown role(s): ' + unknown.join(', ') + '\nAvailable: ' + Object.keys(roles).join(', '));
+  console.error('Unknown role(s): ' + unknown.join(', ') + '\nAvailable: hr, ' + Object.keys(roles).join(', '));
   process.exit(1);
 }
 
 const template = pathToFileURL(join(here, 'template.html')).href;
 const profileDir = join(tmpdir(), 'cv-build-chrome');
 
-for (const key of asked.length ? asked : Object.keys(roles)) {
-  const out = join(outDir, `San-Pila-CV-${roles[key].file}.pdf`);
+const print = (url, out) =>
   execFileSync(chrome, [
     '--headless=new',
     '--disable-gpu',
     '--no-pdf-header-footer',
     `--user-data-dir=${profileDir}`,
     `--print-to-pdf=${out}`,
-    `${template}?role=${key}`,
+    url,
   ], { stdio: 'ignore' });
+
+if (wantHr) {
+  const out = join(outDir, 'San-Pila-CV.pdf');
+  print(pathToFileURL(join(here, 'hr-standard.html')).href, out);
+  console.log('✓ ' + out);
+}
+
+const keys = asked.length ? roleArgs : Object.keys(roles);
+for (const key of keys) {
+  const out = join(outDir, `San-Pila-CV-${roles[key].file}.pdf`);
+  print(`${template}?role=${key}`, out);
   console.log('✓ ' + out);
 }

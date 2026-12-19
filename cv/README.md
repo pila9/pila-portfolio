@@ -26,6 +26,10 @@ node cv/build.mjs frontend data-analyst
 Role names: `product-manager`, `product-owner`, `business-analyst`, `data-analyst`,
 `fullstack`, `ai-engineer`, `frontend`, `web-developer`, `assistant-manager`.
 
+**HR-standard CV** (Cambodia style: photo, personal information, main points only) is a separate
+file, `hr-standard.html`. Edit its text directly, then run `node cv/build.mjs hr`. It is saved as
+`out/San-Pila-CV.pdf`.
+
 To preview a role in a browser, open `template.html?role=frontend` (any role name).
 
 ## Common changes

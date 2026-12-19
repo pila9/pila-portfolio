@@ -686,9 +686,16 @@ export const experiences: ExperienceItem[] = [
     description: 'NiMo builds AI, education and government software for clients in Cambodia. Projects: a national tourism reporting system for a government tourism authority, NiMo Edu (online learning platform) and an AI Smart Glasses mobile app.',
     achievements: [
       {
+        title: 'Team Leader',
+        items: [
+          'Plan and assign development work, review results and guide team members across NiMo projects.',
+        ],
+      },
+      {
         title: 'Cambodia Tourism Business Reporting System – Business Analyst & Developer',
         items: [
           'Business analyst and sole developer for a national system where accommodation businesses send monthly reports (arrivals, nationalities, guest nights, USD and KHR revenue) and government administrators review, approve and export them.',
+          'Managed the project from requirements to delivery: wrote the project plan and timeline, ran client meetings and tracked open decisions.',
           "Analysed the client's requirements (SRS v1.0), prepared the first meeting pack in Khmer, and wrote letters in English and Khmer asking for missing information.",
           'Wrote the Client Decision and Approval Document, turning open questions into agreed rules, such as counting arrivals and guest nights, separate USD and KHR revenue, and a reporting deadline.',
           'Led the client through three approval steps: rules confirmation, approval of 17 screens using a clickable demo I built, and system design.',
@@ -743,6 +750,7 @@ export const experiences: ExperienceItem[] = [
           'Owned and prioritised the product backlog based on business value and user needs.',
           'Planned roadmaps, features and sprints, and kept releases on schedule.',
           'Kept developers, designers, QA and stakeholders aligned, and handled changes and blockers during development.',
+          'Led and mentored the front-end developers through code reviews and technical guidance.',
           'Ran user acceptance testing and used feedback to decide what to improve next.',
           'Tracked progress, risks and releases, and monitored how products performed after launch.',
           'Managed backlogs and sprints in Jira, with GitLab for team collaboration.',
@@ -808,12 +816,20 @@ export const experiences: ExperienceItem[] = [
   },
   {
     id: 'web-dev-secondchance',
-    role: 'Web Developer',
+    role: 'Team Leader & Web Developer',
     company: 'Second Chance Co., Ltd',
     location: 'Phnom Penh, Cambodia',
     period: 'May 2018 — Dec 2019',
-    description: 'A startup, so beyond web development I took on whatever the team needed, including Team Leader and Assistant CTO.',
+    description: 'A startup, so beyond web development I led the development team as Team Leader and Assistant CTO.',
     achievements: [
+      {
+        title: 'Leadership & Teamwork',
+        items: [
+          'Team Leadership: Led the development team as Team Leader and Assistant CTO, coordinating tasks and guiding developers.',
+          'Recruitment Support: Took part in interviewing job candidates.',
+          'Professional Development: Attended an Intel IoT workshop in Malaysia.',
+        ],
+      },
       {
         title: 'Web Developer',
         items: [
@@ -827,14 +843,6 @@ export const experiences: ExperienceItem[] = [
         title: 'Blockchain & Web3',
         items: [
           'Blockchain Integration: Built payment transactions with MetaMask and MyEtherWallet for the company\'s blockchain projects.',
-        ],
-      },
-      {
-        title: 'Leadership & Teamwork',
-        items: [
-          'Technical Leadership: Also acted as Team Leader and Assistant CTO, coordinating the development team.',
-          'Recruitment Support: Took part in interviewing job candidates.',
-          'Professional Development: Attended an Intel IoT workshop in Malaysia.',
         ],
       },
     ],

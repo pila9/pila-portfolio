@@ -105,7 +105,8 @@ window.CV_DATA = {
   //  SKILLS
   // ------------------------------------------------------------------
   skills: [
-    { label: 'Leadership', tags: ['lead'], items: 'Team coordination, planning and prioritisation, stakeholder communication, progress and risk reporting, recruitment interviews' },
+    { label: 'Leadership', tags: ['lead'], items: 'Team leading, task planning, code reviews, mentoring, stakeholder communication, progress reporting, recruitment interviews' },
+    { label: 'Project management', tags: ['lead', 'product'], items: 'Project planning, timelines, sprint planning, progress and risk tracking, release management, client meetings' },
     { label: 'Product', tags: ['product', 'ba'], items: 'Agile, Scrum, roadmaps, backlog management, sprint planning, Jira' },
     { label: 'Business analysis', tags: ['ba', 'product'], items: 'Requirements gathering, user stories, acceptance criteria, workflows, stakeholder management, UAT' },
     { label: 'Data', tags: ['data'], items: 'Python, Pandas, NumPy, SQL, Plotly, Streamlit, KPI tracking, Google Analytics, Hotjar' },
@@ -134,10 +135,18 @@ window.CV_DATA = {
       note: 'NiMo builds AI, education and government software for clients in Cambodia.',
       groups: [
         {
+          title: '',
+          tags: ['all'],
+          bullets: [
+            { tags: ['all'], label: 'Team Leader', text: 'Plan and assign development work, review results and guide team members across NiMo projects.' },
+          ],
+        },
+        {
           title: 'Cambodia Tourism Business Reporting System – Business Analyst & Developer',
           tags: ['all'],
           bullets: [
             { tags: ['all'], text: 'Business analyst and sole developer for a national system where accommodation businesses send monthly arrivals, nationality and USD/KHR revenue reports, and government administrators review, approve and export them.' },
+            { tags: ['product', 'lead'], text: 'Managed the project from requirements to delivery: wrote the project plan and timeline, ran client meetings and tracked open decisions.' },
             { tags: ['ba', 'product', 'lead', 'data'], text: 'Analysed the client SRS and led the client through rules confirmation, approval of 17 screens (with a clickable demo) and system design, recording every decision in a client approval document.' },
             { tags: ['fe', 'be', 'web', 'ai'], text: 'Built the full system alone (NestJS, Next.js, PostgreSQL) in English and Khmer: review and approval workflow, 4 admin levels, Excel and PDF exports.' },
             { tags: ['data', 'be', 'ai', 'fe', 'web', 'ba'], skipRoles: ['product-owner'], text: 'Load-tested with 8,700 businesses and 1 million reports; wrote 51 automated tests covering the SRS test scenarios and acceptance list.' },
@@ -164,7 +173,7 @@ window.CV_DATA = {
             { tags: ['fe', 'be', 'web', 'ai'], skipRoles: ['product-owner'], text: 'Develop and improve the platform end to end: Next.js, React, TypeScript and Tailwind CSS front end, Express APIs, PostgreSQL/Prisma database, deployment on Railway.' },
             { tags: ['all'], text: "Built the customer delivery flow for Cambodia Biz Agent, NiMo's AI business-automation kit: accounts are created automatically on purchase, and buyers get their setup videos and guides in their library." },
             { tags: ['ai', 'be', 'fe', 'web'], skipRoles: ['product-owner'], text: 'Built an admin page to upload and manage setup videos, with an API that shows each video only to customers who bought the product.' },
-            { tags: ['fe', 'web', 'product', 'ba'], text: 'Redesigned UI/UX layouts and user flows using Google Stitch for designs and prototypes.' },
+            { tags: ['fe', 'web', 'product', 'ba'], skipRoles: ['ai-engineer'], text: 'Redesigned UI/UX layouts and user flows using Google Stitch for designs and prototypes.' },
           ],
         },
         {
@@ -185,12 +194,14 @@ window.CV_DATA = {
         {
           title: 'Product Owner',
           tags: ['product', 'ba', 'data'],
+          skipRoles: ['ai-engineer'],
           bullets: [
             { tags: ['product', 'ba', 'all'], text: 'Product owner for UMPay, Orkun and OFL, from first requirements to release.' },
             { tags: ['product', 'ba'], text: 'Turned business needs into clear user stories and acceptance criteria for the development team.' },
             { tags: ['product'], text: 'Owned and prioritised the product backlog based on business value and user needs.' },
             { tags: ['product'], text: 'Planned roadmaps, features and sprints, and kept releases on schedule.' },
             { tags: ['product', 'ba'], text: 'Kept developers, designers, QA and stakeholders aligned, and handled changes and blockers during development.' },
+            { tags: ['lead', 'product', 'ba', 'data'], skipRoles: ['ai-engineer'], text: 'Led and mentored the front-end developers through code reviews and technical guidance.' },
             { tags: ['product', 'ba'], text: 'Ran user acceptance testing and used feedback to decide what to improve next.' },
             { tags: ['product', 'data'], skipRoles: ['ai-engineer'], text: 'Tracked progress, risks and releases, and monitored how products performed after launch.' },
           ],
@@ -202,6 +213,7 @@ window.CV_DATA = {
             { tags: ['fe', 'web', 'be', 'ai'], text: 'Built the admin systems for UMPay, Orkun and OFL, designed around how operations teams really work.' },
             { tags: ['fe', 'web'], text: 'Built customer-facing sites and apps, including the UMPay wallet and checkout pages and the Orkun booking mini app.' },
             { tags: ['fe', 'web'], text: 'Built and maintained responsive web apps with Vue.js, Nuxt.js, React and TypeScript.' },
+            { tags: ['fe', 'web', 'be', 'ai'], skipRoles: ['product-owner'], text: 'Led and mentored the front-end developers through code reviews and technical guidance.' },
             { tags: ['fe'], skipRoles: ['product-owner'], text: 'Designed screens and layouts myself on projects without a UI/UX designer.' },
             { tags: ['fe', 'be', 'ai'], skipRoles: ['product-owner'], text: 'Connected apps to REST APIs and live data with WebSockets and Pusher.' },
             { tags: ['fe', 'web', 'data'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer', 'frontend', 'product-owner'], text: 'Added payment gateways, analytics (Google Analytics, Hotjar), Firebase and multi-language support.' },
@@ -222,16 +234,17 @@ window.CV_DATA = {
             { tags: ['all'], text: 'Developed iOneCards, a multi-merchant e-commerce platform in Nuxt.js, with ABA Pay, Wing and Pi Pay checkout, rewards and vouchers, in English and Khmer.' },
             { tags: ['web'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer', 'frontend'], text: 'Built the iOneCloud company website in WordPress, presenting cloud, hosting and AI chatbot products.' },
             { tags: ['web', 'fe', 'be', 'ai'], text: 'Built responsive web apps with Laravel, PHP, MySQL, JavaScript, jQuery, Bootstrap and Nuxt.js.' },
-            { tags: ['ba', 'product'], text: 'Translated business and client requirements into practical layouts and working features.' },
+            { tags: ['ba', 'product'], skipRoles: ['product-owner'], text: 'Translated business and client requirements into practical layouts and working features.' },
             { tags: ['fe', 'be', 'web', 'data'], skipRoles: ['ai-engineer'], text: 'Designed screens, templates and databases myself, with no UI/UX designer on the team.' },
             { tags: ['fe', 'be', 'web'], skipRoles: ['product-owner', 'ai-engineer', 'fullstack', 'web-developer', 'frontend'], text: 'Tested my own work and fixed bugs, with no dedicated QA team.' },
-            { tags: ['data', 'product', 'fe', 'web'], text: 'Collected user feedback, monitored KPIs and used the data to improve features.' },
+            { tags: ['data', 'product', 'fe', 'web'], skipRoles: ['ai-engineer', 'product-owner'], text: 'Collected user feedback, monitored KPIs and used the data to improve features.' },
             { tags: ['fe', 'web', 'data'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer', 'frontend', 'product-owner'], text: 'Added payment gateways, Firebase, analytics (Google Analytics, Hotjar) and multi-language support.' },
           ],
         },
         {
           title: 'Internal Staff System (team of 2)',
           tags: ['be', 'fe', 'web', 'ba', 'product'],
+          skipRoles: ['product-owner'],
           bullets: [
             { tags: ['be', 'fe', 'web', 'ba', 'product', 'ai'], text: 'Co-developed an internal staff system with Laravel, Vue.js and MySQL, in English and Khmer: leave requests with three-step approval, staff training and quizzes, repair tracking with warranty and parts, a membership card register, and staff permissions.' },
           ],
@@ -247,20 +260,20 @@ window.CV_DATA = {
       ],
     },
     {
-      role: 'Web Developer',
+      role: 'Team Leader & Web Developer',
       company: 'Second Chance Co., Ltd',
       dates: 'May 2018 – Dec 2019',
-      note: 'A startup, so beyond web development I took on whatever the team needed, including Team Leader and Assistant CTO.',
+      note: 'A startup, so beyond web development I led the development team as Team Leader and Assistant CTO.',
       groups: [
         {
           title: '',
           tags: ['all'],
           bullets: [
+            { tags: ['all'], label: 'Team Leadership', text: 'Led the development team as Team Leader and Assistant CTO, coordinating tasks and guiding developers.' },
             { tags: ['web', 'fe', 'be', 'ai'], label: 'Web Application Development', text: 'Built and maintained web apps with ASP.NET MVC, ASP.NET Core, C#, SQL, JavaScript, jQuery, AJAX and Bootstrap.' },
             { tags: ['fe', 'web'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer'], label: 'Custom UI Development', text: 'Designed and built custom templates and screens on my own, with no UI/UX designer on the team.' },
             { tags: ['web', 'be', 'fe', 'ai'], label: 'Blockchain Integration', text: 'Built payment transactions with MetaMask and MyEtherWallet for the company\'s blockchain projects.' },
             { tags: ['web', 'be', 'fe'], label: 'Application Quality & Deployment', text: 'Tested applications, fixed bugs, deployed projects to the server and managed code in GitLab.' },
-            { tags: ['all'], label: 'Technical Leadership', text: 'Also acted as Team Leader and Assistant CTO, coordinating the development team.' },
             { tags: ['all'], label: 'Recruitment & Learning', text: 'Took part in interviewing job candidates; attended an Intel IoT workshop in Malaysia.' },
           ],
         },
@@ -279,7 +292,7 @@ window.CV_DATA = {
             { tags: ['fe', 'mobile', 'product'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer'], label: '3D UI/UX', text: 'Designed interactive 3D interfaces and animations that are easy to use.' },
             { tags: ['fe', 'mobile', 'be'], skipRoles: ['product-owner', 'ai-engineer', 'fullstack', 'web-developer'], label: 'Performance', text: 'Improved frame rate and app size through asset compression, profiling and testing.' },
             { tags: ['product', 'ba', 'data', 'ai'], skipRoles: ['product-owner'], label: 'Research', text: 'Researched new technologies to show real estate projects better in 3D and VR.' },
-            { tags: ['ba', 'product'], label: 'Stakeholder Collaboration', text: 'Turned business needs into practical features and VR experiences.' },
+            { tags: ['ba', 'product'], skipRoles: ['product-owner'], label: 'Stakeholder Collaboration', text: 'Turned business needs into practical features and VR experiences.' },
           ],
         },
       ],
