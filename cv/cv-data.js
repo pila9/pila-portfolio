@@ -109,11 +109,11 @@ window.CV_DATA = {
     { label: 'Product', tags: ['product', 'ba'], items: 'Agile, Scrum, roadmaps, backlog management, sprint planning, Jira' },
     { label: 'Business analysis', tags: ['ba', 'product'], items: 'Requirements gathering, user stories, acceptance criteria, workflows, stakeholder management, UAT' },
     { label: 'Data', tags: ['data'], items: 'Python, Pandas, NumPy, SQL, Plotly, Streamlit, KPI tracking, Google Analytics, Hotjar' },
-    { label: 'AI', tags: ['ai'], items: 'Claude, ChatGPT, Gemini, GitHub Copilot, Codex, Google Stitch, AI-assisted workflows and automation' },
+    { label: 'AI', tags: ['ai'], items: 'Claude, ChatGPT, Gemini API, GitHub Copilot, Codex, Google Stitch, speech recognition and text-to-speech, AI-assisted workflows and automation' },
     { label: 'Mobile', tags: ['mobile', 'fe', 'ai'], skipRoles: ['product-owner'], items: 'Swift, SwiftUI, TestFlight, App Store Connect, Google Play Console' },
     { label: 'Frontend', tags: ['fe', 'web'], items: 'Vue.js, Nuxt.js, React.js, Next.js, JavaScript (ES6+), TypeScript' },
     { label: 'UI frameworks', tags: ['fe', 'web'], skipRoles: ['ai-engineer', 'product-owner'], items: 'Tailwind CSS, Bootstrap, Vuetify, Element UI, MUI' },
-    { label: 'Backend', tags: ['be', 'web', 'ai'], items: 'Node.js, Express, PHP, Laravel, ASP.NET, Python, REST APIs, Prisma' },
+    { label: 'Backend', tags: ['be', 'web', 'ai'], items: 'Node.js, Express, NestJS, PHP, Laravel, ASP.NET, Python, REST APIs, Prisma' },
     { label: 'Databases', tags: ['be', 'data', 'web'], items: 'MySQL, PostgreSQL, SQL Server, MongoDB' },
     { label: 'Real-time', tags: ['fe', 'be'], skipRoles: ['ai-engineer', 'product-owner'], items: 'WebSockets, Pusher, XMPP' },
     { label: 'Tools', tags: ['fe', 'be', 'web', 'ai'], items: 'Git, GitLab, GitHub, Docker, Nginx, CI/CD, Vercel, Railway, Postman, Swagger' },
@@ -131,32 +131,47 @@ window.CV_DATA = {
       role: 'AI Solutions Specialist',
       company: 'NiMo Solutions',
       dates: 'Sep 2026 – Present',
-      note: 'NiMo builds AI and education products for businesses in Cambodia. Projects: NiMo Edu (online learning platform) and an AI Smart Glasses mobile app.',
+      note: 'NiMo builds AI, education and government software for clients in Cambodia.',
       groups: [
+        {
+          title: 'Cambodia Tourism Business Reporting System – Business Analyst & Developer',
+          tags: ['all'],
+          bullets: [
+            { tags: ['all'], text: 'Business analyst and sole developer for a national system where accommodation businesses send monthly arrivals, nationality and USD/KHR revenue reports, and government administrators review, approve and export them.' },
+            { tags: ['ba', 'product', 'lead', 'data'], text: 'Analysed the client SRS and led the client through rules confirmation, approval of 17 screens (with a clickable demo) and system design, recording every decision in a client approval document.' },
+            { tags: ['fe', 'be', 'web', 'ai'], text: 'Built the full system alone (NestJS, Next.js, PostgreSQL) in English and Khmer: review and approval workflow, 4 admin levels, Excel and PDF exports.' },
+            { tags: ['data', 'be', 'ai', 'fe', 'web', 'ba'], skipRoles: ['product-owner'], text: 'Load-tested with 8,700 businesses and 1 million reports; wrote 51 automated tests covering the SRS test scenarios and acceptance list.' },
+            { tags: ['be', 'web', 'ba', 'product'], text: 'Delivered Docker deployment with HTTPS and signed backups, plus user and admin manuals in English and Khmer.' },
+          ],
+        },
+        {
+          title: 'AI Smart Glasses App – Khmer ↔ English Voice Translation',
+          tags: ['all'],
+          bullets: [
+            { tags: ['all'], text: 'Built two-way Khmer ↔ English voice translation in the iPhone app (Swift, SwiftUI); both directions work in the test build.' },
+            { tags: ['ai', 'data', 'be'], skipRoles: ['fullstack', 'web-developer'], text: 'Built a Khmer speech-recognition language model from 325 team-reviewed sentences, and added Cambodian place names to the iPhone recogniser.' },
+            { tags: ['all'], text: 'Cut Khmer spelling errors in recognised speech from 27% to 13% on trained sentences and from 25% to 19% on new ones.' },
+            { tags: ['ai', 'data', 'be'], skipRoles: ['fullstack', 'web-developer', 'frontend'], text: 'Load-tested Khmer → English translation: 537 sentences in an hour, median response time 0.4 seconds.' },
+            { tags: ['ai', 'fe', 'be'], skipRoles: ['product-owner'], text: 'Added a Gemini text-to-speech voice with automatic fallback to a free voice, spoken Khmer numbers, and a guard against non-Khmer letters in translations.' },
+            { tags: ['product', 'ba', 'lead', 'data'], text: 'Reported test results, limits and the decisions needed (voice and speech-recognition providers, API costs) to management.' },
+            { tags: ['fe', 'web', 'mobile', 'product'], skipRoles: ['product-owner'], text: 'Manage builds, testing and releases through TestFlight, App Store Connect and Google Play Console.' },
+          ],
+        },
         {
           title: 'NiMo Edu – Online Learning Platform',
           tags: ['all'],
           bullets: [
-            { tags: ['fe', 'be', 'web', 'ai'], text: 'Develop and improve the NiMo Edu platform (Next.js, React, TypeScript, Tailwind CSS) across front end, backend APIs (Express), PostgreSQL/Prisma database and deployment on Railway.' },
+            { tags: ['fe', 'be', 'web', 'ai'], skipRoles: ['product-owner'], text: 'Develop and improve the platform end to end: Next.js, React, TypeScript and Tailwind CSS front end, Express APIs, PostgreSQL/Prisma database, deployment on Railway.' },
             { tags: ['all'], text: "Built the customer delivery flow for Cambodia Biz Agent, NiMo's AI business-automation kit: accounts are created automatically on purchase, and buyers get their setup videos and guides in their library." },
-            { tags: ['ai', 'be', 'fe', 'web'], skipRoles: ['product-owner'], text: 'Built an admin page to upload, preview and manage setup videos, with an API that shows each video only to customers who bought the product.' },
-            { tags: ['fe', 'web', 'product', 'ba'], text: "Redesigned UI/UX layouts and user flows, including the AI product's sales page, using Google Stitch for designs and prototypes." },
-            { tags: ['ai', 'be'], text: 'Set up an internal test environment, with local stand-ins for Cloudflare Stream and R2, so the team can test uploads without cloud accounts.' },
-          ],
-        },
-        {
-          title: 'AI Smart Glasses Mobile App',
-          tags: ['all'],
-          bullets: [
-            { tags: ['all'], text: 'Maintain and improve the front end of an AI Smart Glasses app in Swift and SwiftUI, including UI/UX, bug fixes and Khmer and multilingual support.' },
-            { tags: ['all'], text: 'Manage builds, testing and releases through TestFlight, App Store Connect and Google Play Console.' },
+            { tags: ['ai', 'be', 'fe', 'web'], skipRoles: ['product-owner'], text: 'Built an admin page to upload and manage setup videos, with an API that shows each video only to customers who bought the product.' },
+            { tags: ['fe', 'web', 'product', 'ba'], text: 'Redesigned UI/UX layouts and user flows using Google Stitch for designs and prototypes.' },
           ],
         },
         {
           title: '',
           tags: ['all'], // keeps this line last; the bullet's own tags decide which CVs show it
           bullets: [
-            { tags: ['ai', 'fe', 'be', 'web'], label: 'AI-assisted development', text: 'Use Claude AI every day for coding, debugging and problem-solving.' },
+            { tags: ['ai', 'fe', 'be', 'web'], skipRoles: ['product-owner'], label: 'AI-assisted development', text: 'Use Claude AI every day for coding, debugging and problem-solving.' },
           ],
         },
       ],
@@ -177,7 +192,7 @@ window.CV_DATA = {
             { tags: ['product'], text: 'Planned roadmaps, features and sprints, and kept releases on schedule.' },
             { tags: ['product', 'ba'], text: 'Kept developers, designers, QA and stakeholders aligned, and handled changes and blockers during development.' },
             { tags: ['product', 'ba'], text: 'Ran user acceptance testing and used feedback to decide what to improve next.' },
-            { tags: ['product', 'data'], text: 'Tracked progress, risks and releases, and monitored how products performed after launch.' },
+            { tags: ['product', 'data'], skipRoles: ['ai-engineer'], text: 'Tracked progress, risks and releases, and monitored how products performed after launch.' },
           ],
         },
         {
@@ -189,8 +204,8 @@ window.CV_DATA = {
             { tags: ['fe', 'web'], text: 'Built and maintained responsive web apps with Vue.js, Nuxt.js, React and TypeScript.' },
             { tags: ['fe'], skipRoles: ['product-owner'], text: 'Designed screens and layouts myself on projects without a UI/UX designer.' },
             { tags: ['fe', 'be', 'ai'], skipRoles: ['product-owner'], text: 'Connected apps to REST APIs and live data with WebSockets and Pusher.' },
-            { tags: ['fe', 'web', 'data'], text: 'Added payment gateways, analytics (Google Analytics, Hotjar), Firebase and multi-language support.' },
-            { tags: ['fe', 'web'], skipRoles: ['product-owner'], text: 'Improved speed, stability, SEO and cross-browser support; managed work in Jira and GitLab.' },
+            { tags: ['fe', 'web', 'data'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer', 'frontend', 'product-owner'], text: 'Added payment gateways, analytics (Google Analytics, Hotjar), Firebase and multi-language support.' },
+            { tags: ['fe', 'web'], skipRoles: ['product-owner', 'fullstack'], text: 'Improved speed, stability, SEO and cross-browser support; managed work in Jira and GitLab.' },
           ],
         },
       ],
@@ -205,13 +220,13 @@ window.CV_DATA = {
           tags: ['web', 'fe', 'be', 'product', 'ba', 'data', 'ai'],
           bullets: [
             { tags: ['all'], text: 'Developed iOneCards, a multi-merchant e-commerce platform in Nuxt.js, with ABA Pay, Wing and Pi Pay checkout, rewards and vouchers, in English and Khmer.' },
-            { tags: ['web'], text: 'Built the iOneCloud company website in WordPress, presenting cloud, hosting and AI chatbot products.' },
+            { tags: ['web'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer', 'frontend'], text: 'Built the iOneCloud company website in WordPress, presenting cloud, hosting and AI chatbot products.' },
             { tags: ['web', 'fe', 'be', 'ai'], text: 'Built responsive web apps with Laravel, PHP, MySQL, JavaScript, jQuery, Bootstrap and Nuxt.js.' },
             { tags: ['ba', 'product'], text: 'Translated business and client requirements into practical layouts and working features.' },
-            { tags: ['fe', 'be', 'web', 'data'], text: 'Designed screens, templates and databases myself, with no UI/UX designer on the team.' },
-            { tags: ['fe', 'be', 'web'], skipRoles: ['product-owner'], text: 'Tested my own work and fixed bugs, with no dedicated QA team.' },
+            { tags: ['fe', 'be', 'web', 'data'], skipRoles: ['ai-engineer'], text: 'Designed screens, templates and databases myself, with no UI/UX designer on the team.' },
+            { tags: ['fe', 'be', 'web'], skipRoles: ['product-owner', 'ai-engineer', 'fullstack', 'web-developer', 'frontend'], text: 'Tested my own work and fixed bugs, with no dedicated QA team.' },
             { tags: ['data', 'product', 'fe', 'web'], text: 'Collected user feedback, monitored KPIs and used the data to improve features.' },
-            { tags: ['fe', 'web', 'data'], text: 'Added payment gateways, Firebase, analytics (Google Analytics, Hotjar) and multi-language support.' },
+            { tags: ['fe', 'web', 'data'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer', 'frontend', 'product-owner'], text: 'Added payment gateways, Firebase, analytics (Google Analytics, Hotjar) and multi-language support.' },
           ],
         },
         {
@@ -224,7 +239,7 @@ window.CV_DATA = {
         {
           title: 'Android Developer',
           tags: ['mobile', 'fe', 'web'],
-          skipRoles: ['product-owner'],
+          skipRoles: ['product-owner', 'ai-engineer', 'fullstack', 'web-developer'],
           bullets: [
             { tags: ['mobile', 'fe', 'web'], text: 'Developed and maintained the iOneCards Android app in Java and Kotlin, adding features and fixing bugs to improve stability.' },
           ],
@@ -242,7 +257,7 @@ window.CV_DATA = {
           tags: ['all'],
           bullets: [
             { tags: ['web', 'fe', 'be', 'ai'], label: 'Web Application Development', text: 'Built and maintained web apps with ASP.NET MVC, ASP.NET Core, C#, SQL, JavaScript, jQuery, AJAX and Bootstrap.' },
-            { tags: ['fe', 'web'], label: 'Custom UI Development', text: 'Designed and built custom templates and screens on my own, with no UI/UX designer on the team.' },
+            { tags: ['fe', 'web'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer'], label: 'Custom UI Development', text: 'Designed and built custom templates and screens on my own, with no UI/UX designer on the team.' },
             { tags: ['web', 'be', 'fe', 'ai'], label: 'Blockchain Integration', text: 'Built payment transactions with MetaMask and MyEtherWallet for the company\'s blockchain projects.' },
             { tags: ['web', 'be', 'fe'], label: 'Application Quality & Deployment', text: 'Tested applications, fixed bugs, deployed projects to the server and managed code in GitLab.' },
             { tags: ['all'], label: 'Technical Leadership', text: 'Also acted as Team Leader and Assistant CTO, coordinating the development team.' },
@@ -261,9 +276,9 @@ window.CV_DATA = {
           tags: ['all'],
           bullets: [
             { tags: ['all'], label: 'Immersive Apps', text: 'Built 2D/3D apps and virtual reality (VR) experiences in Unreal Engine for mobile and Windows, from start to finish.' },
-            { tags: ['fe', 'mobile', 'product'], label: '3D UI/UX', text: 'Designed interactive 3D interfaces and animations that are easy to use.' },
-            { tags: ['fe', 'mobile', 'be'], skipRoles: ['product-owner'], label: 'Performance', text: 'Improved frame rate and app size through asset compression, profiling and testing.' },
-            { tags: ['product', 'ba', 'data', 'ai'], label: 'Research', text: 'Researched new technologies to show real estate projects better in 3D and VR.' },
+            { tags: ['fe', 'mobile', 'product'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer'], label: '3D UI/UX', text: 'Designed interactive 3D interfaces and animations that are easy to use.' },
+            { tags: ['fe', 'mobile', 'be'], skipRoles: ['product-owner', 'ai-engineer', 'fullstack', 'web-developer'], label: 'Performance', text: 'Improved frame rate and app size through asset compression, profiling and testing.' },
+            { tags: ['product', 'ba', 'data', 'ai'], skipRoles: ['product-owner'], label: 'Research', text: 'Researched new technologies to show real estate projects better in 3D and VR.' },
             { tags: ['ba', 'product'], label: 'Stakeholder Collaboration', text: 'Turned business needs into practical features and VR experiences.' },
           ],
         },
@@ -274,7 +289,7 @@ window.CV_DATA = {
       company: 'Norton University projects',
       dates: '2015 – 2016',
       tags: ['web', 'fe', 'be', 'mobile'],
-      skipRoles: ['ai-engineer', 'fullstack'], // student projects: dropped where space is tight
+      skipRoles: ['ai-engineer', 'fullstack', 'frontend'], // student projects: dropped where space is tight
       groups: [
         {
           title: '',
@@ -294,6 +309,7 @@ window.CV_DATA = {
   projects: [
     {
       name: 'E-commerce Sales Analytics',
+      skipRoles: ['fullstack'],
       link: 'Streamlit dashboard',
       tags: ['data', 'ba', 'product', 'ai'],
       text: 'Interactive dashboard analysing two years of orders for a fictional Cambodian online shop: revenue, repeat customers, category, channel and province insights, with plain-language findings. Python, Pandas, Streamlit, Plotly.',
@@ -336,7 +352,7 @@ window.CV_DATA = {
     { title: 'Methodology and Application', place: 'Online course', dates: 'Apr 2024', tags: ['all'] },
     { title: 'Agile Scrum Master', place: 'Online course', dates: 'Feb 2024', tags: ['all'] },
     { title: 'Project Management', place: 'Sunrise Institute of Technology', dates: 'Aug 2023', tags: ['all'] },
-    { title: 'C#, Crystal Reports & SQL Server', place: 'Vocational training', dates: '2016', tags: ['all'] },
+    { title: 'C#, Crystal Reports & SQL Server', place: 'Vocational training', dates: '2016', tags: ['all'], skipRoles: ['ai-engineer', 'frontend', 'product-owner'] },
   ],
 
   reference: {
