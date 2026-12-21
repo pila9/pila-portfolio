@@ -232,7 +232,6 @@ window.CV_DATA = {
           tags: ['web', 'fe', 'be', 'product', 'ba', 'data', 'ai'],
           bullets: [
             { tags: ['all'], text: 'Developed iOneCards, a multi-merchant e-commerce platform in Nuxt.js, with ABA Pay, Wing and Pi Pay checkout, rewards and vouchers, in English and Khmer.' },
-            { tags: ['web'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer', 'frontend'], text: 'Built the iOneCloud company website in WordPress, presenting cloud, hosting and AI chatbot products.' },
             { tags: ['web', 'fe', 'be', 'ai'], text: 'Built responsive web apps with Laravel, PHP, MySQL, JavaScript, jQuery, Bootstrap and Nuxt.js.' },
             { tags: ['ba', 'product'], skipRoles: ['product-owner'], text: 'Translated business and client requirements into practical layouts and working features.' },
             { tags: ['fe', 'be', 'web', 'data'], skipRoles: ['ai-engineer'], text: 'Designed screens, templates and databases myself, with no UI/UX designer on the team.' },
