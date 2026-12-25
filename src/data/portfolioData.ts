@@ -709,58 +709,24 @@ export interface ExperienceItem {
 
 export const experiences: ExperienceItem[] = [
   {
-    id: 'nimo-ai',
-    role: 'AI Solutions Specialist',
-    company: 'NiMo Solutions',
+    id: 'nimo-fullstack',
+    role: 'Full-Stack Developer (Freelancer)',
+    company: 'NiMo Solution Co., Ltd',
     location: 'Phnom Penh, Cambodia',
-    period: 'Sep 2026 — Present',
-    description: 'NiMo builds AI, education and government software for clients in Cambodia. Projects: a national tourism reporting system for a government tourism authority, NiMo Edu (online learning platform) and an AI Smart Glasses mobile app.',
+    period: 'Oct 2026 — Present',
     achievements: [
       {
-        title: 'Team Leader',
+        title: 'Full-Stack Developer',
         items: [
-          'Plan and assign development work, review results and guide team members across NiMo projects.',
-        ],
-      },
-      {
-        title: 'Cambodia Tourism Business Reporting System – Business Analyst & Developer',
-        items: [
-          'Business analyst and sole developer for a national system where accommodation businesses send monthly reports (arrivals, nationalities, guest nights, USD and KHR revenue) and government administrators review, approve and export them.',
-          'Managed the project from requirements to delivery: wrote the project plan and timeline, ran client meetings and tracked open decisions.',
-          "Analysed the client's requirements (SRS v1.0), prepared the first meeting pack in Khmer, and wrote letters in English and Khmer asking for missing information.",
-          'Wrote the Client Decision and Approval Document, turning open questions into agreed rules, such as counting arrivals and guest nights, separate USD and KHR revenue, and a reporting deadline.',
-          'Led the client through three approval steps: rules confirmation, approval of 17 screens using a clickable demo I built, and system design.',
-          'Built the full system alone with NestJS, Next.js and PostgreSQL, in English and Khmer: draft, submit, review, approve and correction workflow, 4 administrator levels, and Excel and PDF exports.',
-          'Load-tested with 8,700 businesses and 1 million reports, and wrote 51 automated tests covering the SRS test scenarios and acceptance list.',
-          'Prepared it for production (Docker, HTTPS, signed backups) and wrote user and administrator manuals in English and Khmer.',
-        ],
-      },
-      {
-        title: 'AI Smart Glasses App – Khmer ↔ English Voice Translation',
-        items: [
-          'Built two-way Khmer ↔ English voice translation in the iPhone app (Swift, SwiftUI); both directions work in the test build.',
-          'Built a Khmer language model for speech recognition from 325 team-reviewed sentences, and added Cambodian place names to the iPhone speech recogniser.',
-          'Cut Khmer spelling errors in recognised speech from 27% to 13% on trained sentences and from 25% to 19% on new ones.',
-          'Load-tested Khmer → English translation: 537 sentences in an hour, with a median response time of 0.4 seconds.',
-          'Added spoken Khmer numbers, fixed sentences being cut in half, and stopped Thai and other non-Khmer letters from appearing in translations.',
-          'Added a Gemini text-to-speech voice with automatic fallback to a free voice; testers understood its speech word for word.',
-          'Reported test results, limits and the decisions needed (voice and speech-recognition providers, API costs) to management.',
-          'Improve UI/UX, fix bugs, support Khmer and other languages, and manage releases through TestFlight, App Store Connect and Google Play Console.',
-        ],
-      },
-      {
-        title: 'NiMo Edu – Online Learning Platform',
-        items: [
-          'Develop and improve the platform end to end: Next.js, React, TypeScript and Tailwind CSS front end, Express APIs, PostgreSQL/Prisma database and deployment on Railway.',
-          "Built the customer delivery flow for Cambodia Biz Agent, NiMo's AI business-automation kit: accounts are created automatically on purchase, and buyers get their setup videos and guides in their library.",
-          'Built an admin page to upload and manage setup videos, with an API that shows each video only to customers who bought the product.',
-          'Redesigned UI/UX layouts and user flows using Google Stitch for designs and prototypes.',
-        ],
-      },
-      {
-        title: 'Tools',
-        items: [
-          'Next.js, React, TypeScript, Tailwind CSS, Node.js, Express, NestJS, PostgreSQL, Prisma, Docker, Swift, SwiftUI, Gemini API, Claude AI, Google Stitch, TestFlight, App Store Connect, Google Play Console, Git, Railway.',
+          "Full-Stack Development: Develop and enhance NiMo Groups' digital solutions, supporting digital transformation and AI-powered business automation services using Next.js, Express.js, and PostgreSQL, including end-to-end customer delivery workflows.",
+          'Government System Development: Served as Business Analyst and sole developer of a national tourism reporting system for a government tourism authority, managing development from requirements gathering through implementation and delivery.',
+          'Backend & Frontend Engineering: Designed and developed the system using NestJS, Next.js, and PostgreSQL, delivering bilingual English and Khmer functionality, 17 application screens, four administrative access levels, review and approval workflows, and Excel/PDF exports.',
+          'System Performance & Quality Assurance: Conducted load testing with datasets covering 8,700 businesses and 1 million reports; developed 51 automated tests and prepared bilingual user and administrator manuals.',
+          'Mobile Application Development: Developed two-way Khmer–English voice translation functionality for the Veanix AI Smart Glasses iOS application using Swift and SwiftUI, reducing Khmer spelling errors.',
+          'AI Solutions Development: Develop and enhance AI-powered business automation solutions, including Cambodia Biz Agent V2, using Python, Claude AI, and Telegram Bot API.',
+          'Mobile Application Maintenance: Maintain and improve Veanix AI Smart Glasses applications using Swift, SwiftUI, and Kotlin, focusing on frontend functionality, UI/UX improvements, and Khmer localization.',
+          'Technical Team Leadership: Plan and assign development tasks, review technical deliverables, troubleshoot issues, and guide team members across NiMo projects.',
+          'Project Planning & Requirements Management: Prepared project plans and development timelines, conducted stakeholder meetings, and coordinated reviews and approvals of business rules, system requirements, application screens, and technical designs.',
         ],
       },
     ],
