@@ -721,13 +721,12 @@ export const experiences: ExperienceItem[] = [
     company: 'iOne Co., Ltd',
     location: 'Phnom Penh, Cambodia',
     period: 'Jan 2020 — May 2022',
-    description: 'The live iOneCards and iOneCloud sites have been redesigned since I left. I am happy to walk through my work on them in an interview.',
+    description: 'The live iOneCards site has been redesigned since I left. I am happy to walk through my work on it in an interview.',
     achievements: [
       {
         title: 'Web Developer',
         items: [
           'Developed iOneCards, a multi-merchant e-commerce platform in Nuxt.js, with ABA Pay, Wing and Pi Pay checkout, rewards and vouchers, in English and Khmer.',
-          'Built the iOneCloud company website in WordPress, presenting cloud servers, storage, hosting and AI chatbot products.',
           'Built responsive web apps with Laravel, PHP, MySQL, JavaScript, jQuery, Bootstrap and Nuxt.js.',
           'Designed screens and templates myself, with no UI/UX designer on the team.',
           'Designed databases to fit each app\'s needs.',
