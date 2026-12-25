@@ -4,6 +4,13 @@ import { personalInfo, resumeUrl } from '@/data/portfolioData'
 import { Download } from '@lucide/vue'
 
 const { scrollTo } = useSmoothScroll()
+
+const highlights = [
+  '8+ Years Experience',
+  'Product Development',
+  'AI Solutions',
+  'Digital Transformation',
+]
 </script>
 
 <template>
@@ -31,6 +38,16 @@ const { scrollTo } = useSmoothScroll()
         <p class="text-xl text-slate-300 mb-6 max-w-3xl">
           {{ personalInfo.tagline }}
         </p>
+
+        <ul class="flex flex-wrap gap-3 mb-8" aria-label="Professional highlights">
+          <li
+            v-for="highlight in highlights"
+            :key="highlight"
+            class="rounded-full border border-emerald-400/30 bg-emerald-400/10 px-4 py-2 text-sm font-medium text-emerald-300"
+          >
+            {{ highlight }}
+          </li>
+        </ul>
 
         <!-- Bio -->
         <p v-if="personalInfo.bio" class="text-lg text-slate-400 mb-8 max-w-2xl">

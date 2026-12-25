@@ -1,6 +1,31 @@
 <script setup lang="ts">
-import { projects } from '@/data/portfolioData'
-import { LoaderCircle } from '@lucide/vue'
+import { computed, nextTick, ref } from 'vue'
+import { projects, type ProjectCategory } from '@/data/portfolioData'
+import { Building2, LoaderCircle, UserRound } from '@lucide/vue'
+
+const tabs = [
+  { id: 'company' as ProjectCategory, label: 'Company Work', icon: Building2 },
+  { id: 'personal' as ProjectCategory, label: 'Personal Projects', icon: UserRound },
+].map((tab) => ({ ...tab, count: projects.filter((p) => p.category === tab.id).length }))
+
+const activeTab = ref<ProjectCategory>('company')
+const visibleProjects = computed(() => projects.filter((p) => p.category === activeTab.value))
+
+// Arrow keys, Home and End move between tabs.
+async function onTabKeydown(event: KeyboardEvent, index: number) {
+  const last = tabs.length - 1
+  const next = {
+    ArrowRight: index === last ? 0 : index + 1,
+    ArrowLeft: index === 0 ? last : index - 1,
+    Home: 0,
+    End: last,
+  }[event.key]
+  if (next === undefined) return
+  event.preventDefault()
+  activeTab.value = tabs[next].id
+  await nextTick()
+  document.getElementById(`projects-tab-${tabs[next].id}`)?.focus()
+}
 </script>
 
 <template>
@@ -17,9 +42,45 @@ import { LoaderCircle } from '@lucide/vue'
         </p>
       </div>
 
-      <div class="space-y-16">
+      <div class="flex justify-center mb-10">
         <div
-          v-for="project in projects"
+          role="tablist"
+          aria-label="Project type"
+          class="grid grid-cols-2 w-full max-w-md gap-1 p-1 bg-slate-800/50 border border-slate-700/50 rounded-xl"
+        >
+          <button
+            v-for="(tab, index) in tabs"
+            :id="`projects-tab-${tab.id}`"
+            :key="tab.id"
+            type="button"
+            role="tab"
+            aria-controls="projects-panel"
+            :aria-selected="activeTab === tab.id"
+            :tabindex="activeTab === tab.id ? 0 : -1"
+            :class="[
+              'inline-flex items-center justify-center gap-2 min-h-11 px-2 sm:px-4 py-2 text-sm font-medium rounded-lg border transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-400',
+              activeTab === tab.id
+                ? 'text-emerald-300 bg-emerald-500/15 border-emerald-400/40'
+                : 'text-slate-400 border-transparent hover:text-slate-200 hover:bg-slate-700/40',
+            ]"
+            @click="activeTab = tab.id"
+            @keydown="onTabKeydown($event, index)"
+          >
+            <component :is="tab.icon" class="hidden sm:block w-4 h-4" aria-hidden="true" />
+            {{ tab.label }}
+            <span class="text-xs opacity-80">{{ tab.count }}</span>
+          </button>
+        </div>
+      </div>
+
+      <div
+        id="projects-panel"
+        role="tabpanel"
+        :aria-labelledby="`projects-tab-${activeTab}`"
+        class="space-y-16"
+      >
+        <div
+          v-for="project in visibleProjects"
           :key="project.id"
           class="group bg-slate-800/50 border border-slate-700/50 rounded-xl overflow-hidden hover:border-emerald-400/50 hover:shadow-xl hover:shadow-emerald-500/10 transition-all duration-300"
         >
@@ -70,6 +131,13 @@ import { LoaderCircle } from '@lucide/vue'
                 </div>
                 <p class="text-slate-400 text-sm">
                   {{ project.subtitle }}
+                </p>
+                <p
+                  v-if="project.company"
+                  class="flex items-center gap-1.5 mt-2 text-xs font-medium text-emerald-300"
+                >
+                  <Building2 class="w-3.5 h-3.5 shrink-0" aria-hidden="true" />
+                  {{ project.company }}
                 </p>
               </div>
 
@@ -172,6 +240,13 @@ import { LoaderCircle } from '@lucide/vue'
                   </svg>
                   {{ extra.label }}
                 </a>
+                <span
+                  v-if="project.comingSoonLabel"
+                  class="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium text-slate-300 bg-slate-900/50 border border-slate-600/50 rounded-lg"
+                  aria-label="App coming soon"
+                >
+                  {{ project.comingSoonLabel }}
+                </span>
               </div>
             </div>
           </div>

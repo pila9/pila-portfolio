@@ -73,8 +73,12 @@ export interface Role {
   icon: Component
 }
 
+export type ProjectCategory = 'company' | 'personal'
+
 export interface Project {
   id: string
+  category: ProjectCategory
+  company?: string
   title: string
   subtitle: string
   description: string
@@ -84,6 +88,7 @@ export interface Project {
   privacyLabel?: string
   buttonText?: string
   status?: string
+  comingSoonLabel?: string
   links: {
     live?: string
     github?: string
@@ -186,6 +191,8 @@ export const resumeUrl = '/San-Pila-CV.pdf'
 export const projects: Project[] = [
   {
     id: 'umpay-admin',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'UMPay Admin Web',
     subtitle: 'Digital Wallet Operations Portal',
     description: 'A secure back-office portal where teams run the UMPay digital wallet and payment system.',
@@ -205,7 +212,7 @@ export const projects: Project[] = [
       'Secure sign-in with Google 2FA, reCAPTCHA and JWT',
       'Available in English, Thai, Chinese, Japanese and Malay',
     ],
-    image: '/projects/umpay-admin.png',
+    image: 'https://placehold.co/800x600/1e293b/ffffff?text=UMPay+Admin',
     techStack: ['Vue.js 2', 'Vue Router', 'Vuex', 'Element UI', 'Axios', 'ApexCharts', 'Vue I18n', 'Laravel 8 REST APIs'],
     privacy: true,
     links: {},
@@ -213,6 +220,8 @@ export const projects: Project[] = [
   },
   {
     id: 'umpay-gateway',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'UMPay Payment Gateway Web',
     subtitle: 'Digital Wallet Checkout Portal',
     description: 'The checkout page customers use to pay merchants with the UMPay wallet.',
@@ -239,6 +248,8 @@ export const projects: Project[] = [
   },
   {
     id: 'umpay-web',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'UMPay Web',
     subtitle: 'Digital Wallet Customer App',
     description: 'The UMPay digital wallet in your browser: manage money, pay and transfer.',
@@ -269,6 +280,8 @@ export const projects: Project[] = [
   },
   {
     id: 'umpay-landing',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'UMPay Landing Web',
     subtitle: 'Digital Wallet Marketing Website',
     description: 'The public website that introduces UMPay and helps visitors sign up or get the app.',
@@ -295,6 +308,8 @@ export const projects: Project[] = [
   },
   {
     id: 'orkun-admin',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'Orkun Admin Web',
     subtitle: 'Marketplace Operations Dashboard',
     description: 'The back-office platform for running the Orkun home-service marketplace.',
@@ -314,7 +329,7 @@ export const projects: Project[] = [
       'Content in more than one language',
       'Works on desktop and mobile',
     ],
-    image: '/projects/orkun-admin.svg',
+    image: 'https://placehold.co/800x600/1e293b/ffffff?text=Orkun+Admin',
     techStack: ['Next.js', 'React', 'Material UI', 'Redux Toolkit', 'Axios', 'Charting Tools', 'Laravel Admin API'],
     privacy: true,
     links: {},
@@ -322,6 +337,8 @@ export const projects: Project[] = [
   },
   {
     id: 'orkun-mini-app',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'Orkun Mini App Web',
     subtitle: 'Customer Booking Application',
     description: 'A mobile-first app for booking and tracking home services inside a host app.',
@@ -349,6 +366,8 @@ export const projects: Project[] = [
   },
   {
     id: 'orkun-landing',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'Orkun Landing Web',
     subtitle: 'Home-Service Marketplace Website',
     description: 'The public website for Orkun, a Cambodian marketplace for trusted local home services.',
@@ -374,6 +393,8 @@ export const projects: Project[] = [
   },
   {
     id: 'gorden-web',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'Gorden Web',
     subtitle: 'Music & Audiobook Discovery',
     description: 'A music and audiobook platform connected to the Gorden/E-Play mobile apps.',
@@ -400,6 +421,8 @@ export const projects: Project[] = [
   },
   {
     id: 'ofl-admin',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'OFL Admin Web',
     subtitle: 'Payments & Card Services Operations Platform',
     description: 'A back-office platform for BusinessFlow digital payments and card services.',
@@ -423,6 +446,8 @@ export const projects: Project[] = [
   },
   {
     id: 'chatwoot',
+    category: 'company',
+    company: 'Everlast Information & Apps Dev Co., Ltd',
     title: 'Chatwoot Customer Engagement',
     subtitle: 'Open-Source Support Platform',
     description: 'An open-source customer support platform that brings every message into one shared inbox.',
@@ -448,6 +473,7 @@ export const projects: Project[] = [
   },
   {
     id: 'inventra-erp',
+    category: 'personal',
     title: 'Inventra ERP & Online Shop',
     subtitle: 'Personal Project: Full-Stack ERP with Customer Shop',
     description: 'A full-stack ERP with a connected customer shop, built as a personal project.',
@@ -480,6 +506,7 @@ export const projects: Project[] = [
     techStack: ['React', 'JavaScript', 'TypeScript', 'Node.js', 'Express REST API', 'Prisma', 'PostgreSQL', 'Vercel'],
     privacy: false,
     status: 'Still Improving',
+    comingSoonLabel: 'App Coming Soon',
     buttonText: 'Open ERP Demo',
     extraLinks: [{ label: 'Visit Online Shop', url: 'https://inventra-erp-starter.vercel.app/shop#home' }],
     links: {
@@ -489,6 +516,7 @@ export const projects: Project[] = [
   },
   {
     id: 'resume-styler',
+    category: 'personal',
     title: 'Resume Styler',
     subtitle: 'Personal Project: Free Online Resume Builder',
     description: 'A free online resume builder that anyone can use, with no sign-up.',
@@ -510,6 +538,7 @@ export const projects: Project[] = [
   },
   {
     id: 'ecommerce-sales-analytics',
+    category: 'personal',
     title: 'E-commerce Sales Analytics',
     subtitle: 'Sales and Customer Analysis Dashboard',
     image: '/projects/ecommerce-sales-analytics.png',
@@ -531,6 +560,8 @@ export const projects: Project[] = [
   },
   {
     id: 'ionecards',
+    category: 'company',
+    company: 'iOne Co., Ltd',
     title: 'iOneCards E-Commerce Platform',
     subtitle: 'E-Commerce Platform (2020–2022)',
     description: 'An online marketplace in Cambodia for products, deals, vouchers and rewards.',
@@ -960,16 +991,18 @@ export const certificates: Certificate[] = [
 ]
 
 export const personalInfo = {
-  name: 'San Pila',
-  title: 'Product & Business Analysis | Software Development | Team Leadership',
-  tagline: 'I turn business goals and user needs into digital products that work.',
+  name: 'Pila San',
+  title: 'Technology Professional | Product Owner | Business Analysis | Software Development',
+  tagline: 'Bridging business needs and technology to build meaningful digital products and solutions.',
   bio: '',
   // About section: one string per paragraph.
   bioLong: [
-    "I'm Pila, a woman in tech from Cambodia who connects business goals with digital products. Since 2017 I have worked in tech, first building software and then moving closer to the business side, helping ideas grow into products that customers use.",
-    'My journey started in software development, building web and mobile applications from start to finish. Along the way I grew into leading teams: guiding developers, working closely with stakeholders and making sure each release brings real value to the business.',
-    'Today I work on AI business-automation products, after years in digital payments, e-commerce and online services. I turn business needs into clear plans and guide products from first idea to launch. Because I understand both the business and the code, I can bring business leaders and engineers together.',
-    "I believe great technology is built by diverse teams and designed for everyone. I'm proud to be part of the growing community of women shaping Cambodia's digital economy, and I'm ready to bring that perspective to teams around the world.",
+    "I'm Pila, a technology professional from Cambodia with 8+ years of experience in <strong>software development, digital product development, and business-focused technology solutions</strong>.",
+    'Since starting my career as a Software Developer in 2017, I have gained hands-on experience in frontend and backend development, database management, API integration, UI/UX design, software testing, and deployment.',
+    'Over the years, I have expanded into Product Ownership and Business Analysis, working with business stakeholders, management, designers, and development teams to analyze requirements, define product features, manage backlogs, and deliver technology solutions aligned with business needs.',
+    'I bring a combination of <strong>software development expertise, product thinking, and business understanding</strong>, allowing me to connect business needs with practical technology solutions.',
+    'My career goal is to continue growing in <strong>Software Development, Business Analysis, Product Management, and Digital Transformation</strong>, contributing to product development, business strategy, process improvement, and technology-driven innovation.',
+    "As a woman in technology in Cambodia, I'm passionate about continuous learning, collaboration, and building digital solutions that create meaningful impact.",
   ],
   profileImage: '/personalInfo/profileImage.png',
 }

@@ -20,7 +20,7 @@ const skillIcons: Record<ProductSkill['icon'], Component> = {
         <p class="text-sm font-medium text-emerald-400 uppercase tracking-wider mb-4">
           About me
         </p>
-        <h2 class="text-3xl font-bold text-slate-100 mb-4">Introduction</h2>
+        <h2 class="text-3xl font-bold text-slate-100 mb-4">About Me</h2>
         <p v-if="personalInfo.bio" class="text-slate-400 max-w-2xl mx-auto">
           {{ personalInfo.bio }}
         </p>
@@ -35,9 +35,8 @@ const skillIcons: Record<ProductSkill['icon'], Component> = {
               :key="i"
               class="text-base leading-relaxed"
               :class="i === 0 ? 'text-lg text-slate-200' : ''"
-            >
-              {{ paragraph }}
-            </p>
+              v-html="paragraph"
+            ></p>
           </div>
         </div>
 
