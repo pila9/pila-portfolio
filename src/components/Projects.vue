@@ -154,8 +154,11 @@ async function onTabKeydown(event: KeyboardEvent, index: number) {
                   :key="item"
                   class="flex gap-2"
                 >
-                  <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" aria-hidden="true"></span>
-                  <span>{{ item }}</span>
+                  <span v-if="item.startsWith('## ')" class="pt-2 font-semibold text-slate-100">{{ item.slice(3) }}</span>
+                  <template v-else>
+                    <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-amber-400" aria-hidden="true"></span>
+                    <span>{{ item }}</span>
+                  </template>
                 </li>
               </ul>
 

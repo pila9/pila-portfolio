@@ -130,7 +130,7 @@ window.CV_DATA = {
   experience: [
     {
       role: 'AI Solutions Specialist',
-      company: 'NiMo Solutions',
+      company: 'NiMo Groups',
       dates: 'Sep 2026 – Present',
       note: 'NiMo builds AI, education and government software for clients in Cambodia.',
       groups: [

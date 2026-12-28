@@ -179,6 +179,7 @@ const contactActive = computed(() => isActive('contact'))
         <!-- Actions -->
         <div class="flex items-center gap-2">
           <a
+            v-if="resumeUrl"
             :href="resumeUrl"
             download="San-Pila-CV.pdf"
             class="hidden items-center gap-1.5 rounded-xl border border-slate-600 px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:border-emerald-400 hover:text-emerald-400 sm:flex"
@@ -243,6 +244,7 @@ const contactActive = computed(() => isActive('contact'))
           </div>
           <div class="mt-3 grid grid-cols-2 gap-2 border-t border-slate-700/60 pt-3">
             <a
+              v-if="resumeUrl"
               :href="resumeUrl"
               download="San-Pila-CV.pdf"
               class="flex items-center justify-center gap-2 rounded-xl border border-slate-600 px-3 py-3 text-sm font-medium text-slate-200 hover:border-emerald-400 hover:text-emerald-400"
@@ -254,6 +256,7 @@ const contactActive = computed(() => isActive('contact'))
             <a
               href="#contact"
               class="flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-400 to-cyan-400 px-3 py-3 text-sm font-semibold text-slate-900"
+              :class="resumeUrl ? '' : 'col-span-2'"
               @click="closeMenu"
             >
               Let's talk

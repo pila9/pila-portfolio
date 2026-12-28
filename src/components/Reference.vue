@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { references } from '@/data/referenceData'
-import { Mail, Phone } from '@lucide/vue'
 </script>
 
 <template>
@@ -33,26 +32,9 @@ import { Mail, Phone } from '@lucide/vue'
           <p class="text-emerald-400 font-medium text-sm mb-1">
             {{ ref.title }}
           </p>
-          <p class="text-slate-400 text-sm mb-4">
+          <p class="text-slate-400 text-sm">
             {{ ref.company }}
           </p>
-          <div class="flex flex-col gap-2 text-sm text-slate-400">
-            <a
-              v-if="ref.email"
-              :href="`mailto:${ref.email}`"
-              class="flex items-center justify-center gap-2 hover:text-emerald-400 transition-colors"
-            >
-              <Mail class="w-4 h-4" />
-              <span>{{ ref.email }}</span>
-            </a>
-            <a
-              :href="`tel:${ref.phone.replace(/\D/g, '')}`"
-              class="flex items-center justify-center gap-2 hover:text-emerald-400 transition-colors"
-            >
-              <Phone class="w-4 h-4" />
-              <span>{{ ref.phone }}</span>
-            </a>
-          </div>
         </div>
       </div>
     </div>

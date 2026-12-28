@@ -27,6 +27,7 @@ const createBrandIcon = (
 export const GitHub = createBrandIcon('simple-icons:github', '#181717')
 export const LinkedIn = createBrandIcon('simple-icons:linkedin', '#0A66C2')
 export const Telegram = createBrandIcon('simple-icons:telegram', '#26A5E4')
+export const Facebook = createBrandIcon('simple-icons:facebook', '#0866FF')
 export const Twitter = createBrandIcon('simple-icons:x', '#000000')
 
 // Frontend & JS Logos
