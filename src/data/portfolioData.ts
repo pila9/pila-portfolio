@@ -750,7 +750,7 @@ export const experiences: ExperienceItem[] = [
       'Gathered user feedback and reviewed product performance to identify improvement opportunities and support continuous product enhancement.',
       'Developed and maintained responsive web applications using Vue.js, Nuxt.js, React.js, JavaScript, and TypeScript for business and administrative systems.',
       'Built reusable components and responsive, user-friendly interfaces across devices.',
-      'Translated business requirements and approved designs into functional interfaces, including projects without dedicated UI/UX design support.',
+      'Translated business requirements and approved designs into functional interfaces, including admin interfaces built without dedicated UI/UX design support.',
       'Integrated RESTful APIs, WebSockets, Pusher, and third-party services to deliver dynamic application features and real-time functionality.',
       'Improved application quality through debugging, troubleshooting, testing, UAT support, and bug resolution.',
       'Managed source code using Git and GitLab, and collaborated with the DevOps team, executing deployment commands on servers to support software releases.',
