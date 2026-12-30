@@ -5,6 +5,12 @@ import { MapPin, Calendar } from '@lucide/vue'
 const isAchievementGroup = (achievement: string | { title: string; items: string[] }): achievement is { title: string; items: string[] } => {
   return typeof achievement === 'object' && 'title' in achievement
 }
+
+// "Label: text" lines show the label in bold.
+const splitLabel = (line: string) => {
+  const match = line.match(/^([^:.]{3,40}):\s+(.*)$/)
+  return match ? { label: `${match[1]}:`, text: match[2] } : { label: '', text: line }
+}
 </script>
 
 <template>
@@ -65,7 +71,9 @@ const isAchievementGroup = (achievement: string | { title: string; items: string
               </div>
               <li v-else class="flex items-start gap-3 text-slate-300 text-sm">
                 <span class="text-emerald-400 mt-0.5 flex-shrink-0">▹</span>
-                <span>{{ achievement }}</span>
+                <span>
+                  <strong v-if="splitLabel(achievement).label" class="font-semibold text-slate-100">{{ splitLabel(achievement).label }}</strong>{{ splitLabel(achievement).label ? ' ' : '' }}{{ splitLabel(achievement).text }}
+                </span>
               </li>
             </template>
           </div>

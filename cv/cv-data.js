@@ -72,11 +72,17 @@ window.CV_DATA = {
         'Full-stack developer with experience since 2017. I build responsive front ends with Vue.js, Nuxt.js, React and TypeScript, and back ends with Node.js, Laravel, REST APIs, Prisma and SQL databases. Currently building the delivery platform for an AI business-automation product with Next.js, Express and PostgreSQL; earlier work includes payment, wallet and marketplace systems, plus my own full-stack ERP and online shop deployed on Vercel.',
     },
     'ai-engineer': {
-      file: 'AI-Engineer',
-      title: 'AI Engineer',
+      file: 'Full-Stack-AI-Engineer',
+      title: 'Full-stack AI Engineer',
       tags: ['ai', 'be', 'fe', 'data'],
       summary:
-        'AI Solutions Specialist with experience since 2017 building web, mobile and product systems. I currently work on an AI-powered learning platform and an AI smart glasses app, build AI-assisted workflows and automation, work daily with AI coding tools, and use Python, TypeScript and REST APIs to connect AI services to real business processes such as customer requests and sales.',
+        'Full-stack AI Engineer with experience since 2017 building web, mobile and product systems. I build front ends with React, Next.js and Vue.js, back ends with Node.js, NestJS and PostgreSQL, and connect AI services such as speech recognition, translation and chat assistants to real business processes. Recent work: Khmer–English voice translation for AI smart glasses, a national tourism reporting system, and my own ERP and online shop with an AI Telegram helper.',
+      achievements: [
+        'Built a national tourism reporting system alone, as business analyst and developer, from requirements to deployment.',
+        'Load-tested that system with 8,700 businesses and 1 million reports, and wrote 51 automated tests.',
+        'Built voice translation between Khmer and English for AI smart glasses, used through an iPhone app.',
+        'Made the app understand spoken Khmer better, with about half as many spelling mistakes on trained sentences.',
+      ],
     },
     frontend: {
       file: 'Frontend-Developer',
@@ -129,7 +135,7 @@ window.CV_DATA = {
   // ------------------------------------------------------------------
   experience: [
     {
-      role: 'AI Solutions Specialist',
+      role: 'AI Solutions Engineer',
       company: 'NiMo Solutions Co., Ltd',
       dates: 'Sep 2026 – Present',
       note: 'NiMo builds AI, education and government software for clients in Cambodia.',
@@ -149,7 +155,7 @@ window.CV_DATA = {
             { tags: ['product', 'lead'], text: 'Managed the project from requirements to delivery: wrote the project plan and timeline, ran client meetings and tracked open decisions.' },
             { tags: ['ba', 'product', 'lead', 'data'], text: 'Analysed the client SRS and led the client through rules confirmation, approval of 17 screens (with a clickable demo) and system design, recording every decision in a client approval document.' },
             { tags: ['fe', 'be', 'web', 'ai'], text: 'Built the full system alone (NestJS, Next.js, PostgreSQL) in English and Khmer: review and approval workflow, 4 admin levels, Excel and PDF exports.' },
-            { tags: ['data', 'be', 'ai', 'fe', 'web', 'ba'], skipRoles: ['product-owner'], text: 'Load-tested with 8,700 businesses and 1 million reports; wrote 51 automated tests covering the SRS test scenarios and acceptance list.' },
+            { tags: ['data', 'be', 'ai', 'fe', 'web', 'ba'], skipRoles: ['ai-engineer', 'product-owner'], text: 'Load-tested with 8,700 businesses and 1 million reports; wrote 51 automated tests covering the SRS test scenarios and acceptance list.' },
             { tags: ['be', 'web', 'ba', 'product'], text: 'Delivered Docker deployment with HTTPS and signed backups, plus user and admin manuals in English and Khmer.' },
           ],
         },
@@ -159,10 +165,10 @@ window.CV_DATA = {
           bullets: [
             { tags: ['all'], text: 'Built two-way Khmer ↔ English voice translation in the iPhone app (Swift, SwiftUI); both directions work in the test build.' },
             { tags: ['ai', 'data', 'be'], skipRoles: ['fullstack', 'web-developer'], text: 'Built a Khmer speech-recognition language model from 325 team-reviewed sentences, and added Cambodian place names to the iPhone recogniser.' },
-            { tags: ['all'], text: 'Cut Khmer spelling errors in recognised speech from 27% to 13% on trained sentences and from 25% to 19% on new ones.' },
-            { tags: ['ai', 'data', 'be'], skipRoles: ['fullstack', 'web-developer', 'frontend'], text: 'Load-tested Khmer → English translation: 537 sentences in an hour, median response time 0.4 seconds.' },
+            { skipRoles: ['ai-engineer'], tags: ['all'], text: 'Cut Khmer spelling errors in recognised speech from 27% to 13% on trained sentences and from 25% to 19% on new ones.' },
+            { tags: ['ai', 'data', 'be'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer', 'frontend'], text: 'Load-tested Khmer → English translation: 537 sentences in an hour, median response time 0.4 seconds.' },
             { tags: ['ai', 'fe', 'be'], skipRoles: ['product-owner'], text: 'Added a Gemini text-to-speech voice with automatic fallback to a free voice, spoken Khmer numbers, and a guard against non-Khmer letters in translations.' },
-            { tags: ['product', 'ba', 'lead', 'data'], text: 'Reported test results, limits and the decisions needed (voice and speech-recognition providers, API costs) to management.' },
+            { skipRoles: ['ai-engineer'], tags: ['product', 'ba', 'lead', 'data'], text: 'Reported test results, limits and the decisions needed (voice and speech-recognition providers, API costs) to management.' },
             { tags: ['fe', 'web', 'mobile', 'product'], skipRoles: ['product-owner'], text: 'Manage builds, testing and releases through TestFlight, App Store Connect and Google Play Console.' },
           ],
         },
@@ -273,7 +279,7 @@ window.CV_DATA = {
             { tags: ['fe', 'web'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer'], label: 'Custom UI Development', text: 'Designed and built custom templates and screens on my own, with no UI/UX designer on the team.' },
             { tags: ['web', 'be', 'fe', 'ai'], label: 'Blockchain Integration', text: 'Built payment transactions with MetaMask and MyEtherWallet for the company\'s blockchain projects.' },
             { tags: ['web', 'be', 'fe'], label: 'Application Quality & Deployment', text: 'Tested applications, fixed bugs, deployed projects to the server and managed code in GitLab.' },
-            { tags: ['all'], label: 'Recruitment & Learning', text: 'Took part in interviewing job candidates; attended an Intel IoT workshop in Malaysia.' },
+            { skipRoles: ['ai-engineer'], tags: ['all'], label: 'Recruitment & Learning', text: 'Took part in interviewing job candidates; attended an Intel IoT workshop in Malaysia.' },
           ],
         },
       ],
@@ -290,7 +296,7 @@ window.CV_DATA = {
             { tags: ['all'], label: 'Immersive Apps', text: 'Built 2D/3D apps and virtual reality (VR) experiences in Unreal Engine for mobile and Windows, from start to finish.' },
             { tags: ['fe', 'mobile', 'product'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer'], label: '3D UI/UX', text: 'Designed interactive 3D interfaces and animations that are easy to use.' },
             { tags: ['fe', 'mobile', 'be'], skipRoles: ['product-owner', 'ai-engineer', 'fullstack', 'web-developer'], label: 'Performance', text: 'Improved frame rate and app size through asset compression, profiling and testing.' },
-            { tags: ['product', 'ba', 'data', 'ai'], skipRoles: ['product-owner'], label: 'Research', text: 'Researched new technologies to show real estate projects better in 3D and VR.' },
+            { tags: ['product', 'ba', 'data', 'ai'], skipRoles: ['ai-engineer', 'product-owner'], label: 'Research', text: 'Researched new technologies to show real estate projects better in 3D and VR.' },
             { tags: ['ba', 'product'], skipRoles: ['product-owner'], label: 'Stakeholder Collaboration', text: 'Turned business needs into practical features and VR experiences.' },
           ],
         },
@@ -343,7 +349,7 @@ window.CV_DATA = {
       name: 'Inventra ERP & Online Shop',
       link: 'inventra-erp-starter.vercel.app',
       tags: ['fe', 'be', 'web', 'product', 'ba', 'data', 'ai'],
-      text: 'Full-stack ERP with a connected online shop: inventory, production, orders, payments (KHQR, bank transfer, ABA PayWay), sales reports and an activity log. React, Node.js, Express, Prisma, PostgreSQL.',
+      text: 'Full-stack ERP with a connected online shop: inventory, production, orders, payments (KHQR, bank transfer, ABA PayWay), sales reports, an activity log and a Telegram helper bot with AI answers. React, Next.js, Flutter, Node.js, Express, Prisma, PostgreSQL, Gemini AI.',
     },
     {
       name: 'Resume Styler',
@@ -361,7 +367,7 @@ window.CV_DATA = {
 
   certifications: [
     { title: 'Practical Leadership Skills', place: 'Online course', dates: 'Dec 2024', tags: ['product', 'ba', 'all'] },
-    { title: 'Methodology and Application', place: 'Online course', dates: 'Apr 2024', tags: ['all'] },
+    { title: 'Methodology and Application', place: 'Online course', dates: 'Apr 2024', skipRoles: ['ai-engineer'], tags: ['all'] },
     { title: 'Agile Scrum Master', place: 'Online course', dates: 'Feb 2024', tags: ['all'] },
     { title: 'Project Management', place: 'Sunrise Institute of Technology', dates: 'Aug 2023', tags: ['all'] },
     { title: 'C#, Crystal Reports & SQL Server', place: 'Vocational training', dates: '2016', tags: ['all'], skipRoles: ['ai-engineer', 'frontend', 'product-owner'] },

@@ -281,6 +281,7 @@ function convert(body, baseDir) {
         blocks.push(twoColTable(rows, 2100));
       } else if (c.tag === 'table') tableBlock(c);
       else if (has(c, 'item')) item(c);
+      else if (c.tag === 'ul') els(c).forEach((li) => blocks.push(bullet(li)));
       else if (c.tag === 'p') blocks.push(para(runs(c), { spacing: { after: 60, line: 264 } }));
       else walk(c);
     }

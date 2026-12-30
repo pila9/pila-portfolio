@@ -721,20 +721,16 @@ export interface ExperienceItem {
 export const experiences: ExperienceItem[] = [
   {
     id: 'nimo-fullstack',
-    role: 'AI Solutions Specialist (Freelancer)',
+    role: 'AI Solutions Engineer',
     company: 'NiMo Solutions Co., Ltd',
     location: 'Phnom Penh, Cambodia',
     period: 'Sep 2026 — Present',
     achievements: [
-      {
-        title: 'AI Solutions Specialist',
-        items: [
-          'Sole developer and Business Analyst of a national tourism reporting system (NestJS, Next.js, PostgreSQL), with bilingual screens, approval workflows and Excel/PDF exports.',
-          'Built multilingual voice translation for Veanix AI Smart Glasses between Khmer, English and other languages, and maintain the mobile apps (Swift, SwiftUI, Kotlin).',
-          'Develop AI-powered business automation, including Cambodia Biz Agent V2 (Python, Claude AI, Telegram Bot API).',
-          'Plan and assign development tasks, review deliverables and coordinate requirement and design approvals with stakeholders.',
-        ],
-      },
+      'Team Leadership: Plan and assign development tasks, review deliverables, and guide team members across projects.',
+      'Government System Development: Served as Business Analyst and sole developer for a national Cambodia Tourism Business Reporting System, handling requirements, client approvals, system design, and full-stack development using NestJS, Next.js, and PostgreSQL.',
+      'AI Mobile App Development: Develop and maintain AI-powered mobile applications for iOS and Android, including Khmer–English voice translation, speech recognition, and AI-powered text-to-speech.',
+      'AI Product Development: Developed a self-service onboarding and configuration platform for Cambodia Biz Agent, enabling customers to independently access product setup guides and instructional videos after purchase. Implemented automated account creation, admin content management, and purchase-based access control using Next.js, React, TypeScript, Tailwind CSS, Express.js, PostgreSQL, and Prisma. Deployed the platform on Railway.',
+      'AI-Assisted Development: Use Claude AI for coding, debugging, testing, and problem-solving to improve development efficiency.',
     ],
   },
   {
