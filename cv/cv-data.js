@@ -90,7 +90,7 @@ window.CV_DATA = {
       title: 'Assistant Manager',
       tags: ['lead', 'product', 'ba', 'data'],
       summary:
-        'Team-focused professional with experience since 2017 in product and technology. As a Product Owner from 2022 to 2026 I planned work, set priorities and kept developers, designers, QA and stakeholders aligned through to release. Earlier, at a startup, I acted as Team Leader and Assistant CTO, coordinating the development team and interviewing candidates. Trained in leadership, project management and Agile Scrum.',
+        'Team-focused professional with experience since 2017 in product and technology. As a Product Owner from 2022 to 2026 I planned work, set priorities and kept developers, designers, QA and stakeholders aligned through to release. Earlier, at a startup, I acted as Team Leader and Assistant CEO, coordinating the development team and interviewing candidates. Trained in leadership, project management and Agile Scrum.',
     },
     'web-developer': {
       file: 'Web-Developer',
@@ -130,7 +130,7 @@ window.CV_DATA = {
   experience: [
     {
       role: 'AI Solutions Specialist',
-      company: 'NiMo Groups',
+      company: 'NiMo Solutions Co., Ltd',
       dates: 'Sep 2026 – Present',
       note: 'NiMo builds AI, education and government software for clients in Cambodia.',
       groups: [
@@ -262,13 +262,13 @@ window.CV_DATA = {
       role: 'Team Leader & Web Developer',
       company: 'Second Chance Co., Ltd',
       dates: 'May 2018 – Dec 2019',
-      note: 'A startup, so beyond web development I led the development team as Team Leader and Assistant CTO.',
+      note: 'A startup, so beyond web development I led the development team as Team Leader and Assistant CEO.',
       groups: [
         {
           title: '',
           tags: ['all'],
           bullets: [
-            { tags: ['all'], label: 'Team Leadership', text: 'Led the development team as Team Leader and Assistant CTO, coordinating tasks and guiding developers.' },
+            { tags: ['all'], label: 'Team Leadership', text: 'Led the development team as Team Leader and Assistant CEO, coordinating tasks and guiding developers.' },
             { tags: ['web', 'fe', 'be', 'ai'], label: 'Web Application Development', text: 'Built and maintained web apps with ASP.NET MVC, ASP.NET Core, C#, SQL, JavaScript, jQuery, AJAX and Bootstrap.' },
             { tags: ['fe', 'web'], skipRoles: ['ai-engineer', 'fullstack', 'web-developer'], label: 'Custom UI Development', text: 'Designed and built custom templates and screens on my own, with no UI/UX designer on the team.' },
             { tags: ['web', 'be', 'fe', 'ai'], label: 'Blockchain Integration', text: 'Built payment transactions with MetaMask and MyEtherWallet for the company\'s blockchain projects.' },

@@ -722,7 +722,7 @@ export const experiences: ExperienceItem[] = [
   {
     id: 'nimo-fullstack',
     role: 'AI Solutions Specialist (Freelancer)',
-    company: 'NiMo Groups',
+    company: 'NiMo Solutions Co., Ltd',
     location: 'Phnom Penh, Cambodia',
     period: 'Sep 2026 — Present',
     achievements: [
@@ -805,12 +805,12 @@ export const experiences: ExperienceItem[] = [
     company: 'Second Chance Co., Ltd',
     location: 'Phnom Penh, Cambodia',
     period: 'May 2018 — Dec 2019',
-    description: 'A startup, so beyond web development I led the development team as Team Leader and Assistant CTO.',
+    description: 'A startup, so beyond web development I led the development team as Team Leader and Assistant CEO.',
     achievements: [
       {
         title: 'Leadership & Teamwork',
         items: [
-          'Team Leadership: Led the development team as Team Leader and Assistant CTO, coordinating tasks and guiding developers.',
+          'Team Leadership: Led the development team as Team Leader and Assistant CEO, coordinating tasks and guiding developers.',
           'Recruitment Support: Took part in interviewing job candidates.',
           'Professional Development: Attended an Intel IoT workshop in Malaysia.',
         ],
